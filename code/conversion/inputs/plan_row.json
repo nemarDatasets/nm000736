@@ -1,0 +1,18 @@
+{
+ "id": "osf_54q2j",
+ "cid": "osf:54q2j",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "21.52",
+ "participants": "unknown",
+ "format": "nirs; snirf",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "2.84",
+ "n_files": "220",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/54q2j",
+ "title": "speech_fNIRS_4Months"
+}

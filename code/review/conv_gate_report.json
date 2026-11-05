@@ -1,0 +1,46 @@
+{
+ "id": "osf_54q2j",
+ "cid": "osf:54q2j",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 2132,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1490,
+   "warning:JSON_KEY_RECOMMENDED": 640,
+   "warning:TOO_FEW_AUTHORS": 1,
+   "warning:EVENTS_TSV_MISSING": 1
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 71,
+  "ok": 71,
+  "data_exact": 71,
+  "n_times_ok": 71,
+  "time_equal": 71,
+  "mne_ok": 71
+ },
+ "events": {
+  "expected": 20180,
+  "tsv": 20180,
+  "src_stim_rows": 40660,
+  "duplicate_rows": 20180,
+  "placeholder_rows": 300,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 431,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 431,
+ "bytes": 709983480,
+ "subjects": 71,
+ "hours": 21.517,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

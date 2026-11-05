@@ -1,0 +1,1813 @@
+{
+ "id": "osf_54q2j",
+ "n_files": 71,
+ "checked": 71,
+ "files": [
+  {
+   "file": "sub-5030/nirs/sub-5030_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16890,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23567169999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5056/nirs/sub-5056_task-speech_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16752,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.38936685000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5072/nirs/sub-5072_task-speech_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16806,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3429898
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5164/nirs/sub-5164_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16896,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25600219999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5169/nirs/sub-5169_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16884,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.33236014999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5176/nirs/sub-5176_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.624999999999996,
+   "n_times": 18606,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.319841
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5177/nirs/sub-5177_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17364,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31801159999999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5179/nirs/sub-5179_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17010,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34698585
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5180/nirs/sub-5180_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 17508,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.29848589999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5191/nirs/sub-5191_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16890,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 292,
+   "annotations": 292,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.35638855
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5194/nirs/sub-5194_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 20640,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3707052
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5195/nirs/sub-5195_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17052,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28961525
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5199/nirs/sub-5199_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 15600,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 265,
+   "annotations": 265,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.37498805
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5209/nirs/sub-5209_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 17418,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31199489999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5215/nirs/sub-5215_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17370,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2819468
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5216/nirs/sub-5216_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16890,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 292,
+   "annotations": 292,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31547095
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5221/nirs/sub-5221_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17088,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.36866835
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5231/nirs/sub-5231_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16716,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3487998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5232/nirs/sub-5232_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 17766,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24495604999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5235/nirs/sub-5235_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16692,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23319415
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5242/nirs/sub-5242_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16902,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.30826175
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5257/nirs/sub-5257_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16800,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31090405
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5263/nirs/sub-5263_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16818,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.257643
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5278/nirs/sub-5278_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16956,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21742630000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5285/nirs/sub-5285_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16806,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.46353029999999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5286/nirs/sub-5286_task-speech_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16896,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.36054275
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5287/nirs/sub-5287_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16896,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.50257145
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5290/nirs/sub-5290_task-speech_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16860,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2574136
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5300/nirs/sub-5300_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16902,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.4434922
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5302/nirs/sub-5302_task-speech_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16932,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.4166784
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5303/nirs/sub-5303_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 17022,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31703214999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5308/nirs/sub-5308_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17010,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.34385980000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5310/nirs/sub-5310_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16956,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25442560000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5317/nirs/sub-5317_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16848,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.36990575000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5340/nirs/sub-5340_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16926,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.44756385
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5341/nirs/sub-5341_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 21606,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28310880000000005
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5348/nirs/sub-5348_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000002,
+   "n_times": 16578,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.35978564999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5349/nirs/sub-5349_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16926,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.40774515
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5351/nirs/sub-5351_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17196,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.35557965
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5352/nirs/sub-5352_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16914,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2804957
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5357/nirs/sub-5357_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16926,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.30802450000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5360/nirs/sub-5360_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17256,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3468979
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5362/nirs/sub-5362_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16944,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.32563600000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5373/nirs/sub-5373_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 17058,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3098453
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5383/nirs/sub-5383_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17148,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.35208134999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5388/nirs/sub-5388_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16860,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2362282
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5459/nirs/sub-5459_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17190,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.41269144999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5474/nirs/sub-5474_task-speech_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16608,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3406626
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5477/nirs/sub-5477_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16926,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.32324155
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5478/nirs/sub-5478_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16848,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.18831704999999999
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5497/nirs/sub-5497_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16740,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 289,
+   "annotations": 289,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28373845
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5502/nirs/sub-5502_task-speech_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000002,
+   "n_times": 16662,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.38294645
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5516/nirs/sub-5516_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16794,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26286405
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5518/nirs/sub-5518_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 21486,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.41696065000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5523/nirs/sub-5523_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16986,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2795665
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5545/nirs/sub-5545_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17088,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.4241106
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5553/nirs/sub-5553_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 11268,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 193,
+   "annotations": 193,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.41391904999999996
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5572/nirs/sub-5572_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16830,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26250645
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5587/nirs/sub-5587_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17574,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.5418851
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5620/nirs/sub-5620_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16872,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 289,
+   "annotations": 289,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1891488
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5621/nirs/sub-5621_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000002,
+   "n_times": 16758,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2987935
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5628/nirs/sub-5628_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17346,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.44748580000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5633/nirs/sub-5633_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 17358,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.39951575
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5638/nirs/sub-5638_task-speech_nirs.snirf",
+   "warnings": [
+    "Limited 1 annotation(s) that were expanding outside the data range."
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000004,
+   "n_times": 16554,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.44513495000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5683/nirs/sub-5683_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16890,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22238515
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5686/nirs/sub-5686_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16890,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31158664999999997
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5702/nirs/sub-5702_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16914,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3038086
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5721/nirs/sub-5721_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 18432,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.37183385
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5748/nirs/sub-5748_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16860,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2962196
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5759/nirs/sub-5759_task-speech_nirs.snirf",
+   "warnings": [],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625,
+   "n_times": 16896,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": 290,
+   "annotations": 290,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.36283545
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-5765/nirs/sub-5765_task-speech_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-5765_task-speech.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/"
+   ],
+   "n_ch": 48,
+   "types": {
+    "fnirs_cw_amplitude": 48
+   },
+   "n_fnirs": 48,
+   "sfreq": 15.625000000000002,
+   "n_times": 13764,
+   "sidecar_sfreq": 15.625,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3393115
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 3408
+ },
+ "sfreqs": [
+  15.624999999999996,
+  15.625,
+  15.625000000000002,
+  15.625000000000004
+ ],
+ "annotations_total": 20180,
+ "verdict": "LOAD_OK",
+ "seconds": 23.3
+}
