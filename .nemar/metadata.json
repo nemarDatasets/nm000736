@@ -1,0 +1,67 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Blanco, Borja": {
+      "orcid": "0000-0001-5533-2086"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/54q2j",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000736",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000736",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "speech_fNIRS_4Months",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "676 MB (72 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 71 participants (about 4 months of age) during a speech task, totalling roughly 21.5 hours. The data are continuous-wave intensity recordings at 760 and 850 nm, converted to BIDS-NIRS (SNIRF format) from the original OSF release. Stimulus events are included for 12 condition labels.",
+  "methods_description": "Continuous-wave fNIRS recorded at two wavelengths (760 and 850 nm) with a flat 2-D probe layout. Original SNIRF files were copied unchanged except for metadata tags, with no filtering or resampling. Events were extracted from the SNIRF stimulus groups, with duplicate entries removed.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "speech"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "BIDS-NIRS"
+    }
+  ],
+  "source_hash": "1e4613faaf3ff5fc8c05943cecea2f47dcc146db662489356b47088f9869dcf3"
+}
