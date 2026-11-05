@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/osf_54q2j/ unchanged (220 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS of speech processing in 4-month-old infants (Blanco 2024)" (was "speech_fNIRS_4Months").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (220 files, 2,842,954,774 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 911207ec88, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

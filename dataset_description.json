@@ -1,5 +1,5 @@
 {
-  "Name": "speech_fNIRS_4Months",
+  "Name": "fNIRS of speech processing in 4-month-old infants (Blanco 2024)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
