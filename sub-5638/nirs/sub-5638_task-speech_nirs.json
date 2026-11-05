@@ -1,0 +1,9 @@
+{
+  "TaskName": "speech",
+  "SamplingFrequency": 15.625,
+  "NIRSChannelCount": 48,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 12,
+  "RecordingDuration": 1059.46,
+  "RecordingType": "continuous"
+}

@@ -1,0 +1,53 @@
+# speech_fNIRS_4Months
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Source
+
+- Repository: osf (osf:54q2j)
+- Dataset DOI: https://doi.org/10.17605/osf.io/54q2j
+- URL: https://osf.io/54q2j/
+- Creators (repository metadata): Blanco, Borja
+- Publication year: 2024
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+## Contents of this copy
+
+- Recordings converted: 71 of 71 selected (snirf files in the release); subjects: 71; total duration: 21.517 h.
+- fNIRS recording files found by the census, by format: {'snirf': 72, 'nirs': 72}. Only the snirf files were converted.
+- 1 files hold the same data as another file (same signal fingerprint) and were converted once.
+- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 72, 'nirs': 72, 'pdf': 2, 'rtf': 1, 'xlsx': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): speech.
+- Wavelengths (census, nm): 760; 850.
+- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (SNIRF dataType 1).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3408}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 71 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- A participant list (xlsx) with sex and age in days exists in the release; it is not merged into participants.tsv here (its codes use another prefix and the sheet holds free-text notes).
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 71 of 71 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 20180 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- 20180 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
+- 300 placeholder stimulus entries (a condition with no trials stored as a single 0) are not events and are not listed.
+- Condition labels found by the census: 1; 10; 2; 3; 4; 5; 6; 7; 8; 9; 11; 12.
+
+## Known gaps
+
+- no associated paper identified.
+
