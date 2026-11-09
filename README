@@ -57,3 +57,13 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+
+## Paper and verification
+
+- Repository record: Blanco, Borja (first author) (2024). speech_fNIRS_4Months. https://doi.org/10.17605/osf.io/54q2j
+- Association with this dataset: no-paper (data statement: OSF project 'speech_fNIRS_4Months' with a marker readme only / deposit ReferencesAndLinks https://doi.org/10.17605/osf.io/54q2j; task: forward vs backward speech conditions (readme markers) / deposit deposit name: speech processing in 4-month-old infants; authors: Blanco, Borja / deposit Authors: Blanco, Borja).
+- Checked against this deposit at commit d668f070d221 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.17605_osf.io_54q2j.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (0): none of the checked facts.
+- Filled in from the repository record (0): no BIDS metadata field.
+- Disagrees (0): nothing.

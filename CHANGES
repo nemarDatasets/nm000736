@@ -1,3 +1,7 @@
+1.0.3
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit d668f070d221; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.17605_osf.io_54q2j.txt, LICENSE.txt (CC-BY).
+
 1.0.2
   - sourcedata/osf_54q2j/ unchanged (220 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
