@@ -1,72 +1,72 @@
-participant_id
-sub-5030
-sub-5056
-sub-5072
-sub-5164
-sub-5169
-sub-5176
-sub-5177
-sub-5179
-sub-5180
-sub-5191
-sub-5194
-sub-5195
-sub-5199
-sub-5209
-sub-5215
-sub-5216
-sub-5221
-sub-5231
-sub-5232
-sub-5235
-sub-5242
-sub-5257
-sub-5263
-sub-5278
-sub-5285
-sub-5286
-sub-5287
-sub-5290
-sub-5300
-sub-5302
-sub-5303
-sub-5308
-sub-5310
-sub-5317
-sub-5340
-sub-5341
-sub-5348
-sub-5349
-sub-5351
-sub-5352
-sub-5357
-sub-5360
-sub-5362
-sub-5373
-sub-5383
-sub-5388
-sub-5459
-sub-5474
-sub-5477
-sub-5478
-sub-5497
-sub-5502
-sub-5516
-sub-5518
-sub-5523
-sub-5545
-sub-5553
-sub-5572
-sub-5587
-sub-5620
-sub-5621
-sub-5628
-sub-5633
-sub-5638
-sub-5683
-sub-5686
-sub-5702
-sub-5721
-sub-5748
-sub-5759
-sub-5765
+participant_id	sex	age_days
+sub-5030	n/a	n/a
+sub-5056	n/a	n/a
+sub-5072	n/a	n/a
+sub-5164	F	125
+sub-5169	F	112
+sub-5176	F	125
+sub-5177	M	124
+sub-5179	M	128
+sub-5180	M	123
+sub-5191	F	123
+sub-5194	F	123
+sub-5195	F	127
+sub-5199	M	125
+sub-5209	M	129
+sub-5215	F	122
+sub-5216	F	127
+sub-5221	M	118
+sub-5231	F	120
+sub-5232	M	118
+sub-5235	M	119
+sub-5242	M	126
+sub-5257	n/a	n/a
+sub-5263	n/a	n/a
+sub-5278	M	122
+sub-5285	n/a	n/a
+sub-5286	n/a	n/a
+sub-5287	F	116
+sub-5290	F	124
+sub-5300	n/a	n/a
+sub-5302	F	124
+sub-5303	F	125
+sub-5308	F	122
+sub-5310	F	127
+sub-5317	F	126
+sub-5340	M	124
+sub-5341	F	124
+sub-5348	F	121
+sub-5349	F	124
+sub-5351	F	124
+sub-5352	M	127
+sub-5357	n/a	n/a
+sub-5360	F	120
+sub-5362	F	126
+sub-5373	M	118
+sub-5383	F	119
+sub-5388	F	122
+sub-5459	F	127
+sub-5474	F	128
+sub-5477	M	121
+sub-5478	M	128
+sub-5497	M	129
+sub-5502	M	127
+sub-5516	F	127
+sub-5518	M	131
+sub-5523	F	129
+sub-5545	M	127
+sub-5553	F	123
+sub-5572	M	128
+sub-5587	F	128
+sub-5620	M	130
+sub-5621	M	129
+sub-5628	F	129
+sub-5633	F	126
+sub-5638	F	120
+sub-5683	F	129
+sub-5686	M	131
+sub-5702	F	133
+sub-5721	F	129
+sub-5748	M	126
+sub-5759	F	128
+sub-5765	n/a	n/a
