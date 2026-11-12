@@ -1,0 +1,28 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T5: heuristic: 2D layout at sourcePos2D/detectorPos2D, physical scale: 1 mm of layout = 1 mm of arc (LengthUnit mm), registered to the positions stated in the dataset's papers (paper-round evidence nm000736.json, numbering explicit_in_paper): 20 optode positions and 0 channel positions; rigid fit of each 2D layout patch in the scalp tangent plane at the mean direction of its targets (rotation and translation, no scale; a mirror image of the drawing is used only when it fits more than 3 mm better), then the exponential map onto the scalp (patch of 10 optodes: 10 targets, RMS 11.1 mm; patch of 10 optodes: 10 targets, RMS 11.1 mm); fit RMS 11.1 mm (no projection). Targets: D1 label F8 (P3); D2 label F6 (P3); D3 label FT8 (P3); D4 label C6 (P3); D5 label TP8 (P3); D6 label P6 (P3); D7 label F7 (P3); D8 label F5 (P3); D9 label FT7 (P3); D10 label C5 (P3); D11 label TP7 (P3); D12 label P5 (P3); S1 label FC6 (P3); S2 label T8 (P3); S3 label CP6 (P3); S4 label P8 (P3); S5 label FC5 (P3); S6 label T7 (P3); S7 label CP5 (P3); S8 label P7 (P3)",
+  "ProvenanceTier": "T5",
+  "Heuristic": true,
+  "MontageID": "m478ef9e6f1731731",
+  "MontageChannels": "montages/m478ef9e6f1731731_channels.tsv",
+  "RecordingsDescribed": 1,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-5231/nirs/sub-5231_optodes.tsv",
+  "SourceCoordsystemFile": "sub-5231/nirs/sub-5231_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "Other",
+  "SourceRecording": "sub-5341/nirs/sub-5341_task-speech_nirs.snirf",
+  "TransformRecordingUnitsToFsaverageMm": null,
+  "TransformNote": "no single affine (2D layout mapped onto the scalp, or template positions)",
+  "UnitCheck": {
+    "status": "declared",
+    "multiplier": 1.0,
+    "near_median_mm": 20.0,
+    "median_mm": 25.0,
+    "frac_short": 0.0
+  },
+  "SdDistanceProvenance": "recording positions, LengthUnit mm",
+  "FitRMSmm": 11.090393807170438,
+  "GeneratedBy": "geomd0_v35"
+}
