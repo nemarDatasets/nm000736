@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of speech processing in 4-month-old infants (Blanco 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of speech processing in 4-month-old infants, comprising 71 recordings of continuous-wave intensity at 760 and 850 nm. The data were converted to BIDS-NIRS (SNIRF format) from the original OSF release, and each recording includes stimulus events across 12 conditions. Optode layouts are 2-D only.",
-  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) during a speech task in infants. Recordings were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling, and with metadata anonymized.",
+  "title": "fNIRS responses to forward and backward speech in infants (Blanco 2024)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 71 infants, around 4 months old, who listened to forward and backward speech. It was converted to BIDS-NIRS in SNIRF format from the original OSF release. Recordings are continuous-wave intensity at 760 and 850 nm, with stimulus events for the speech conditions.",
+  "methods_description": "Continuous-wave fNIRS recordings at 760 and 850 nm during a speech task with forward and backward speech conditions. Original data were converted to SNIRF/BIDS-NIRS without filtering or resampling. Probe layouts are 2-D only.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,18 +16,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "speech processing"
-    },
-    {
       "term": "infants"
     },
     {
-      "term": "language development"
+      "term": "speech perception"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "forward and backward speech"
+    },
+    {
+      "term": "language development"
     }
   ],
   "related_identifiers": [
@@ -53,7 +51,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.31 GB (292 files)"
+    "3.31 GB (293 files)"
   ],
   "formats": [
     ".json",
@@ -70,5 +68,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "7b6b820a7194aa91360e87160dd9759855d6344dbc83fa5c7a524467bdaf6e77"
+  "source_hash": "22212dd86c7ad57af8d4a3f3e9979fccf28de81b3221389ce67c294dc3d97ef6"
 }
