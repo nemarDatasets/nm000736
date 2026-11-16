@@ -50,6 +50,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 ## Known gaps
 
 - no associated paper identified.
+- Time unit: the SNIRF files of all 71 recordings declare the time unit 'unknown'. Read as seconds, their time axes give a sampling rate of 15.625 Hz; no evidence supports milliseconds, and the time axes can be read as seconds. Signal data were not changed.
 
 ## Source data, code and quality checks (version 1.0.2)
 

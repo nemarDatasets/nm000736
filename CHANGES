@@ -1,3 +1,6 @@
+1.0.9
+  - Documented the time unit of recordings whose SNIRF files declare it as 'unknown' (read as seconds) in Known gaps; signal data were not changed
+
 1.0.8
   - Name changed to "fNIRS responses to forward and backward speech in infants (Blanco 2024)" (was "fNIRS of speech processing in 4-month-old infants (Blanco 2024)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
