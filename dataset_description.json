@@ -24,5 +24,6 @@
       "URL": "https://osf.io/54q2j/"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets)."
+  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
+  "Version": "1.0.12"
 }
