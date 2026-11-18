@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS responses to forward and backward speech in infants (Blanco 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 71 infants, around 4 months old, who listened to forward and backward speech. It was converted to BIDS-NIRS in SNIRF format from the original OSF release. Recordings are continuous-wave intensity at 760 and 850 nm, with stimulus events for the speech conditions.",
-  "methods_description": "Continuous-wave fNIRS recordings at 760 and 850 nm during a speech task with forward and backward speech conditions. Original data were converted to SNIRF/BIDS-NIRS without filtering or resampling. Probe layouts are 2-D only.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 71 infants, around 4 months of age, listening to forward and backward speech. Continuous-wave data at 760 and 850 nm were collected during a speech task and converted to BIDS-NIRS in SNIRF format. It supports research on early speech processing and the development of infant auditory and language networks.",
+  "methods_description": "Continuous-wave fNIRS recordings at two wavelengths (760 and 850 nm) were acquired at about 15.6 Hz during a speech task contrasting forward and backward speech. Raw intensity SNIRF files were converted to BIDS with a flat 2-D probe layout and stimulus events listed per run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,6 +26,9 @@
     },
     {
       "term": "language development"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -68,5 +71,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "22212dd86c7ad57af8d4a3f3e9979fccf28de81b3221389ce67c294dc3d97ef6"
+  "source_hash": "13b1e94bb47780989039dd1e2e69eade68516024e8a79d7e99963f0e35732aff"
 }
