@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS responses to forward and backward speech in infants (Blanco 2024)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 71 infants, around 4 months of age, listening to forward and backward speech. It is a BIDS-NIRS conversion of a public OSF release, stored as SNIRF with continuous-wave intensity at 760 and 850 nm and a 2-D probe layout. The recordings total about 21.5 hours and include stimulus event markers for the speech task.",
-  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) at about 15.6 Hz, using a 2-D optode layout. Raw SNIRF files were converted to BIDS-NIRS without filtering, resampling or rescaling. Events were derived from the stimulus groups in the source files, with duplicates removed.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 71 four-month-old infants listening to forward and backward speech. Continuous-wave data at 760 and 850 nm were converted to BIDS-NIRS (SNIRF format) from the original OSF release, with events marking the stimulus conditions. It supports research on early speech processing in infancy.",
+  "methods_description": "Continuous-wave fNIRS recordings (wavelengths 760 and 850 nm, about 15.6 Hz sampling rate) were collected during a speech task contrasting forward and backward speech. Original SNIRF files were copied unchanged, apart from metadata tags, and a 2-D probe layout was provided. Events were extracted from the stimulus groups in the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "infant"
+      "term": "infants"
     },
     {
       "term": "speech perception"
@@ -25,10 +25,10 @@
       "term": "backward speech"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "language development"
     },
     {
-      "term": "language development"
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "b1d3d2292ab9e0abc680bf54d9fe271616b2f3078f298f68722f82c1fe39dbc1"
+  "source_hash": "5de9027f69e455289c36a72b925ba9db73953251580fd499175fdb56deb4452f"
 }
