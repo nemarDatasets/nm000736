@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS responses to forward and backward speech in infants (Blanco 2024)",
+  "Name": "speech_fNIRS_4Months: fNIRS study of speech at 4 months",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -25,5 +25,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.13"
+  "Version": "1.0.13",
+  "EthicsApprovals": [
+    "Basque Center on Cognition, Brain and Language (BCBL) local ethical committee"
+  ]
 }
