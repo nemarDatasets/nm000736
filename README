@@ -1,4 +1,4 @@
-# fNIRS responses to forward and backward speech in infants (Blanco 2024)
+# speech_fNIRS_4Months: fNIRS study of speech at 4 months
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
@@ -24,13 +24,15 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Participants
 
-- participants.tsv lists the 71 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
-- A participant list (xlsx) with sex and age in days exists in the release; it is not merged into participants.tsv here (its codes use another prefix and the sheet holds free-text notes).
+- participants.tsv lists the 71 converted subjects with two columns besides participant_id: sex (M/F) and age_days (age in days).
+- Where the two columns come from: the release participant list sourcedata/osf_54q2j/speech_participant_list.xlsx (sheet 'Sheet1'), columns GENDER (copied to sex) and DAYS (copied to age_days), values unchanged. Rows were matched to participant_id by the participant number (the BIDS labels are the participant numbers of the release; sourcedata/subject_map.tsv).
+- De-identification: only these two values are copied. The other columns of the sheet (CODE, NOTES, Keeper, Random, Group, LANGUAGE, % SPANISH), including its free-text notes, are not copied into participants.tsv; age is given in days of life, not as a birth date.
+- Coverage by the source release: the participant list is a file of the public OSF release osf.io/54q2j (CC BY 4.0), kept unchanged in sourcedata/, so the included fields are covered by the source release and its licence.
 
 ## Conversion
 
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 71 of 71 converted files open with mne.io.read_raw_snirf (MNE-Python).
 

@@ -3,9 +3,9 @@
     "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
   },
   "age_days": {
-    "Description": "Age in days, as given per participant by the source table (column 'DAYS'); the deposit README line 28 describes this participant list as holding 'sex and age in days'",
+    "Description": "Age in days, as given per participant by the source table (column 'DAYS')",
     "Units": "day",
-    "Source": "Per-participant values from the source table sourcedata/osf_54q2j/speech_participant_list.xlsx (sheet 1 'Sheet1', column 'DAYS'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "Per-participant values from the source table sourcedata/osf_54q2j/speech_participant_list.xlsx (sheet 1 'Sheet1', column 'DAYS'); source rows matched to participant_id with the conversion subject map."
   },
   "sex": {
     "Description": "Sex of the participant, as given per participant by the source table",
@@ -13,6 +13,6 @@
       "M": "male",
       "F": "female"
     },
-    "Source": "Per-participant values from the source table sourcedata/osf_54q2j/speech_participant_list.xlsx (sheet 1 'Sheet1', column 'GENDER'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    "Source": "Per-participant values from the source table sourcedata/osf_54q2j/speech_participant_list.xlsx (sheet 1 'Sheet1', column 'GENDER'); source rows matched to participant_id with the conversion subject map."
   }
 }

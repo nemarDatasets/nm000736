@@ -1,3 +1,12 @@
+1.0.14 2026-11-30
+  - README title set to the dataset Name "speech_fNIRS_4Months: fNIRS study of speech at 4 months" (it was "fNIRS responses to forward and backward speech in infants (Blanco 2024)").
+  - README: participants section matches participants.tsv: the columns sex and age_days, their source columns (GENDER, DAYS of the release participant list), what was not copied, and their coverage by the public source release (it said that the list was not merged).
+  - participants.json: descriptions no longer refer to README line numbers or internal work steps.
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - sourcedata/README: heading no longer calls this copy private.
+  - No data file changed.
+  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+
 1.0.13
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
