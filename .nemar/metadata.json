@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months: fNIRS study of speech at 4 months",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 71 four-month-old infants listening to forward and backward speech. Data were converted from the public OSF release to BIDS-NIRS in SNIRF format, with continuous-wave intensity measured at 760 and 850 nm. It supports research on early speech processing in the infant brain.",
-  "methods_description": "Continuous-wave fNIRS was recorded at two wavelengths (760 and 850 nm) at about 15.6 Hz while infants heard forward and backward speech conditions. The original SNIRF files were copied into BIDS-NIRS without filtering, resampling, or rescaling. The probe layout is 2-D only. Ethical approval came from the BCBL local ethics committee.",
+  "description": "An fNIRS dataset of speech processing in 4-month-old infants, with 71 recordings (about 21.5 hours in total) acquired at 760 and 850 nm. The task contrasted forward and backward speech conditions. This is a BIDS-NIRS conversion of the public OSF release, with raw continuous-wave intensity data in SNIRF format, event annotations, and participant sex and age in days.",
+  "methods_description": "Continuous-wave fNIRS recordings at two wavelengths (760 and 850 nm), sampled at about 15.6 Hz, were collected from 71 infants during a speech task with forward versus backward speech conditions. The original files were converted to SNIRF/BIDS-NIRS without filtering, resampling or rescaling. The probe layout is 2-D only.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,21 +16,19 @@
       "term": "fNIRS"
     },
     {
-      "term": "infants"
+      "term": "infant"
     },
     {
       "term": "speech perception"
     },
     {
-      "term": "backward speech"
-    },
-    {
       "term": "language development"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "forward and backward speech"
     }
   ],
   "related_identifiers": [
@@ -74,5 +72,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "f1bc3ad403569675c1326d82e399a42ae37f4e28c9f5ecf1398163a9f55e0cfd"
+  "source_hash": "dc051491db45fd30d0c2fda4c4f254ce8dee00d8a7c3718764435112b581e260"
 }
