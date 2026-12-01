@@ -1,6 +1,11 @@
-# speech_fNIRS_4Months: fNIRS study of speech at 4 months
+# speech_fNIRS_4Months
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+
+
+## Citation and contact
+
+Blanco, Borja. "speech_fNIRS_4Months". https://osf.io/54q2j/. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -10,6 +15,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Creators (repository metadata): Blanco, Borja
 - Publication year: 2024
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Basque Center on Cognition, Brain and Language (BCBL) local ethical committee.
+
+
+## At a glance
+
+- 71 participant(s); 143 SNIRF recording(s); task(s): speech; sampling 15.625 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

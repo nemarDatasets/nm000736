@@ -1,5 +1,5 @@
 {
-  "Name": "speech_fNIRS_4Months: fNIRS study of speech at 4 months",
+  "Name": "speech_fNIRS_4Months",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -20,12 +20,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.17605/osf.io/54q2j",
+      "DOI": "10.17605/osf.io/54q2j",
       "URL": "https://osf.io/54q2j/"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "Version": "1.0.14",
+  "HowToAcknowledge": "Please cite Blanco, Borja. \"speech_fNIRS_4Months\". https://osf.io/54q2j/, and this NEMAR deposit.",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "Basque Center on Cognition, Brain and Language (BCBL) local ethical committee"
   ]
