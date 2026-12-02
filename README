@@ -1,5 +1,8 @@
-# speech_fNIRS_4Months
+# speech_fNIRS_4Months: fNIRS study of speech at 4 months
 
+## What this dataset is
+
+BIDS (raw) fNIRS dataset: speech_fNIRS_4Months. This deposit contains 71 participant(s); 143 SNIRF recording(s); task(s): speech. Source record: https://osf.io/54q2j/.
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 
@@ -17,9 +20,9 @@ Blanco, Borja. "speech_fNIRS_4Months". https://osf.io/54q2j/. This deposit is a 
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: Basque Center on Cognition, Brain and Language (BCBL) local ethical committee.
 
 
@@ -40,10 +43,10 @@ Blanco, Borja. "speech_fNIRS_4Months". https://osf.io/54q2j/. This deposit is a 
 
 ## Participants
 
-- participants.tsv lists the 71 converted subjects with two columns besides participant_id: sex (M/F) and age_days (age in days).
-- Where the two columns come from: the release participant list sourcedata/osf_54q2j/speech_participant_list.xlsx (sheet 'Sheet1'), columns GENDER (copied to sex) and DAYS (copied to age_days), values unchanged. Rows were matched to participant_id by the participant number (the BIDS labels are the participant numbers of the release; sourcedata/subject_map.tsv).
-- De-identification: only these two values are copied. The other columns of the sheet (CODE, NOTES, Keeper, Random, Group, LANGUAGE, % SPANISH), including its free-text notes, are not copied into participants.tsv; age is given in days of life, not as a birth date.
-- Coverage by the source release: the participant list is a file of the public OSF release osf.io/54q2j (CC BY 4.0), kept unchanged in sourcedata/, so the included fields are covered by the source release and its licence.
+- participants.tsv lists the 71 converted subjects with two columns besides participant_id: sex (M/F) and age_days (age in days), both documented in participants.json.
+- Derivation: sex and age_days were copied unchanged from speech_participant_list.xlsx (sheet 'Sheet1', columns GENDER and DAYS) of the upstream public OSF release (https://osf.io/54q2j/, CC-BY-4.0). Rows were matched to participant_id by participant number via sourcedata/subject_map.tsv.
+- De-identification: only GENDER (copied to sex) and DAYS (copied to age_days) were merged into participants.tsv. All other columns of the upstream spreadsheet (CODE, NOTES, Keeper, Random, Group, LANGUAGE, % SPANISH), including free-text notes, were omitted; age is given in days of life rather than as a birth date.
+- Coverage and omitted documents: the source spreadsheet speech_participant_list.xlsx and the two QA PDFs (discarded_participants_QA.pdf, included_participants_QA.pdf) are omitted from sourcedata/osf_54q2j/ in this NEMAR deposit and remain available from the upstream public OSF release (https://osf.io/54q2j/, CC-BY-4.0), which covers all included participant fields.
 
 ## Conversion
 
@@ -71,7 +74,7 @@ Blanco, Borja. "speech_fNIRS_4Months". https://osf.io/54q2j/. This deposit is a 
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/osf_54q2j/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/osf_54q2j/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.

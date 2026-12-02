@@ -1,3 +1,14 @@
+1.0.16 2026-12-02
+  - Restored descriptive dataset Name 'speech_fNIRS_4Months: fNIRS study of speech at 4 months' and matching README title.
+  - Reconciled README, participants.json, participants.tsv, and sourcedata/README after removing speech_participant_list.xlsx and the two QA PDFs from sourcedata/.
+  - removed 3 auxiliary document/image/debris file(s).
+  - generated factual overview section from dataset metadata.
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - updated sourcedata provenance note in README.
+  - removed stale file references from README.
+  - updated sourcedata provenance note in sourcedata/README.
+  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+
 1.0.15 2026-12-01
   - Enrichment: Name 'speech_fNIRS_4Months: fNIRS study of speech at 4 months' -> author title.
   - Enrichment: SourceDatasets DOI bare.

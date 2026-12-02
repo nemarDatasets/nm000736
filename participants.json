@@ -5,7 +5,7 @@
   "age_days": {
     "Description": "Age in days, as given per participant by the source table (column 'DAYS')",
     "Units": "day",
-    "Source": "Per-participant values from the source table sourcedata/osf_54q2j/speech_participant_list.xlsx (sheet 1 'Sheet1', column 'DAYS'); source rows matched to participant_id with the conversion subject map."
+    "Source": "Per-participant values from speech_participant_list.xlsx (sheet 'Sheet1', column 'DAYS') of the public OSF release https://osf.io/54q2j/ (omitted from sourcedata/ in this NEMAR deposit); source rows matched to participant_id via sourcedata/subject_map.tsv."
   },
   "sex": {
     "Description": "Sex of the participant, as given per participant by the source table",
@@ -13,6 +13,6 @@
       "M": "male",
       "F": "female"
     },
-    "Source": "Per-participant values from the source table sourcedata/osf_54q2j/speech_participant_list.xlsx (sheet 1 'Sheet1', column 'GENDER'); source rows matched to participant_id with the conversion subject map."
+    "Source": "Per-participant values from speech_participant_list.xlsx (sheet 'Sheet1', column 'GENDER') of the public OSF release https://osf.io/54q2j/ (omitted from sourcedata/ in this NEMAR deposit); source rows matched to participant_id via sourcedata/subject_map.tsv."
   }
 }
