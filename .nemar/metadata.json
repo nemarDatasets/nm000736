@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "speech_fNIRS_4Months",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 71 four-month-old infants listening to speech, with forward versus backward speech conditions. The data are a BIDS-NIRS (SNIRF) conversion of a public OSF release, with 143 recordings of raw continuous-wave intensity at 760 and 850 nm. Participant sex and age in days are included.",
-  "methods_description": "Continuous-wave fNIRS was recorded at wavelengths of 760 and 850 nm with a sampling rate of about 15.6 Hz, while infants were presented with speech stimuli in forward and backward conditions. SNIRF files were copied unchanged except for de-identified metadata tags, and the conversion was verified by re-reading the output files and comparing them with the source.",
+  "title": "speech_fNIRS_4Months: fNIRS study of speech at 4 months",
+  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset on speech processing in 4-month-old infants. It contains 143 SNIRF recordings from 71 participants, with forward versus backward speech conditions. Data were recorded with continuous-wave raw intensity at 760 and 850 nm.",
+  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of about 15.6 Hz in 4-month-old infants listening to speech stimuli. Original SNIRF files were converted to BIDS without filtering, resampling, or rescaling. Probe layouts are 2D only, and events were derived from the stimulus groups.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,19 +16,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "infant"
-    },
-    {
       "term": "speech perception"
+    },
+    {
+      "term": "infants"
     },
     {
       "term": "language development"
     },
     {
-      "term": "SNIRF"
+      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -61,15 +58,13 @@
     ".mat",
     ".md",
     ".nirs",
-    ".pdf",
     ".py",
     ".rtf",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
-    ".xlsx",
     ".yml"
   ],
-  "source_hash": "10f6171b5c3f80a452468d2e34d98a6ac91af835090ab16f285b2302855743f3"
+  "source_hash": "992cc4825fe80f2557ec1554b411377889de619e7b1efeae60310775bab9a168"
 }
