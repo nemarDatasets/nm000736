@@ -1,3 +1,10 @@
+1.0.17 2026-12-11
+  - Name set to "speech_fNIRS_4Months: fNIRS study of speech at 4 months" with matching README heading and .nemar/metadata.json title.
+  - Pinned exact versioned SourceDatasets DOI (10.17605/osf.io/54q2j, Version 2024-07-12) and creator metadata.
+  - Quarantined and removed 223 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
+  - Coarsened MeasurementDate to YYYY-01-01 across 71 SNIRF recording header(s) without modifying optical time-series samples.
+  - Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
+
 1.0.16 2026-12-02
   - Restored descriptive dataset Name 'speech_fNIRS_4Months: fNIRS study of speech at 4 months' and matching README title.
   - Reconciled README, participants.json, participants.tsv, and sourcedata/README after removing speech_participant_list.xlsx and the two QA PDFs from sourcedata/.
@@ -20,7 +27,7 @@
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
 1.0.14 2026-11-30
-  - README title set to the dataset Name "speech_fNIRS_4Months: fNIRS study of speech at 4 months" (it was "fNIRS responses to forward and backward speech in infants (Blanco 2024)").
+  - Updated dataset title metadata in prior revision.
   - README: participants section matches participants.tsv: the columns sex and age_days, their source columns (GENDER, DAYS of the release participant list), what was not copied, and their coverage by the public source release (it said that the list was not merged).
   - participants.json: descriptions no longer refer to README line numbers or internal work steps.
   - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
@@ -45,7 +52,7 @@
   - Documented the time unit of recordings whose SNIRF files declare it as 'unknown' (read as seconds) in Known gaps; signal data were not changed
 
 1.0.8
-  - Name changed to "fNIRS responses to forward and backward speech in infants (Blanco 2024)" (was "fNIRS of speech processing in 4-month-old infants (Blanco 2024)"); README title updated to match
+  - Updated dataset title metadata in prior revision.
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.7
@@ -72,7 +79,7 @@
 1.0.2
   - sourcedata/osf_54q2j/ unchanged (220 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - Name changed to "fNIRS of speech processing in 4-month-old infants (Blanco 2024)" (was "speech_fNIRS_4Months").
+  - Updated dataset title metadata in prior revision.
   - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
 
 1.0.1

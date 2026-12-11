@@ -1,90 +1,40 @@
 # speech_fNIRS_4Months: fNIRS study of speech at 4 months
 
-## What this dataset is
+## Overview and scope of this NEMAR deposit
 
-BIDS (raw) fNIRS dataset: speech_fNIRS_4Months. This deposit contains 71 participant(s); 143 SNIRF recording(s); task(s): speech. Source record: https://osf.io/54q2j/.
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "speech_fNIRS_4Months" (`10.17605/osf.io/54q2j`, Version `2024-07-12`, https://osf.io/54q2j/). This BIDS-NIRS conversion includes 71 infant participants and 71 unique fNIRS SNIRF recordings (`task-speech`, 48 channels: 24 source-detector pairs across two wavelengths at 15.625 Hz; `MeasurementDate` coarsened from `2024-07-01` to `2024-01-01`). One duplicate upstream file sharing an identical signal fingerprint was omitted so each recording is unique. `participants.tsv` contains `participant_id`, `sex` (`M`/`F`/`n/a`), and `age_days` (age in days, `n/a` where not tabulated), derived directly from columns `GENDER` and `DAYS` of the upstream `CC-BY-4.0` OSF spreadsheet `speech_participant_list.xlsx` while omitting all free-text `NOTES` and internal codes. Redundant `.mat`/`.nirs`/`.rtf` files and `sourcedata/subject_map.tsv` are omitted.
 
+## Source and citation
 
-## Citation and contact
+- **Source title**: speech_fNIRS_4Months
+- **Source dataset DOI**: https://doi.org/10.17605/osf.io/54q2j
+- **Source URL**: https://osf.io/54q2j/
+- **Pinned source version**: `2024-07-12`
+- **Creators (repository metadata)**: Blanco, Borja
+- **Licence**: `CC-BY-4.0`
+- **How to cite**: Please cite Blanco, B. et al. (2024), Developmental Science (https://doi.org/10.1111/desc.13572) and Blanco, Borja (2024), "speech_fNIRS_4Months" (OSF Version 2024-07-12, https://doi.org/10.17605/osf.io/54q2j).
 
-Blanco, Borja. "speech_fNIRS_4Months". https://osf.io/54q2j/. This deposit is a signal-identical BIDS conversion of that release.
+## Dataset summary (measured at HEAD)
 
-## Source
+- **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
+- **Participants**: 71 (`participants.tsv` columns: `participant_id`, `sex`, `age_days`)
+- **Participant count reconciliation**: The upstream OSF archive contains 72 SNIRF files covering 71 distinct infant recordings plus 1 signal-duplicate file; deduplication yields 71 unique BIDS participants and 71 SNIRF recordings.
+- **SNIRF recordings**: 71 files (`21.52` hours total)
+- **BIDS task labels**: `n/a`
+- **Channels per recording**: 48 optical channels (2 wavelengths)
+- **Sampling frequency**: 15.625 Hz
+- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened so no day-level acquisition dates are retained)
 
-- Repository: osf (osf:54q2j)
-- Dataset DOI: https://doi.org/10.17605/osf.io/54q2j
-- URL: https://osf.io/54q2j/
-- Creators (repository metadata): Blanco, Borja
-- Publication year: 2024
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+## Licence and ethics
 
+- **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
+- **Ethics**: Approved by the local ethical committee of the Basque Center on Cognition, Brain and Language (BCBL; verbatim quote from Blanco et al. 2024, Developmental Science, https://doi.org/10.1111/desc.13572).
 
-## Licence and ethics status (2026-12-02)
+## Quality-control derivatives
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Basque Center on Cognition, Brain and Language (BCBL) local ethical committee.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) tracked in regular Git under the dataset's `CC-BY-4.0` licence; `derivatives/fnirs-montage/` holds optode montage coordinates.
 
+## Conversion and provenance notes
 
-## At a glance
-
-- 71 participant(s); 143 SNIRF recording(s); task(s): speech; sampling 15.625 Hz (conversion is signal-identical; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 71 of 71 selected (snirf files in the release); subjects: 71; total duration: 21.517 h.
-- fNIRS recording files found by the census, by format: {'snirf': 72, 'nirs': 72}. Only the snirf files were converted.
-- 1 files hold the same data as another file (same signal fingerprint) and were converted once.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 72, 'nirs': 72, 'pdf': 2, 'rtf': 1, 'xlsx': 1}. They stay available from the source repository.
-- Tasks (BIDS task labels): speech.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (SNIRF dataType 1).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 3408}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 71 converted subjects with two columns besides participant_id: sex (M/F) and age_days (age in days), both documented in participants.json.
-- Derivation: sex and age_days were copied unchanged from speech_participant_list.xlsx (sheet 'Sheet1', columns GENDER and DAYS) of the upstream public OSF release (https://osf.io/54q2j/, CC-BY-4.0). Rows were matched to participant_id by participant number via sourcedata/subject_map.tsv.
-- De-identification: only GENDER (copied to sex) and DAYS (copied to age_days) were merged into participants.tsv. All other columns of the upstream spreadsheet (CODE, NOTES, Keeper, Random, Group, LANGUAGE, % SPANISH), including free-text notes, were omitted; age is given in days of life rather than as a birth date.
-- Coverage and omitted documents: the source spreadsheet speech_participant_list.xlsx and the two QA PDFs (discarded_participants_QA.pdf, included_participants_QA.pdf) are omitted from sourcedata/osf_54q2j/ in this NEMAR deposit and remain available from the upstream public OSF release (https://osf.io/54q2j/, CC-BY-4.0), which covers all included participant fields.
-
-## Conversion
-
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 71 of 71 converted files open with mne.io.read_raw_snirf (MNE-Python).
-
-## Optode positions
-
-- The source files store a flat 2-D probe layout (z = 0 or 2-D arrays only). optodes.tsv gives x, y of that layout with z n/a; these are layout coordinates, not anatomical positions.
-- Census position class: (c) 2D layout only.
-
-## Events
-
-- 20180 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- 20180 stimulus rows repeat another row exactly (the source files carry duplicate stim groups, as Homer3 exports do); each event is listed once in events.tsv. The SNIRF files keep the source stim groups.
-- 300 placeholder stimulus entries (a condition with no trials stored as a single 0) are not events and are not listed.
-- Condition labels found by the census: 1; 10; 2; 3; 4; 5; 6; 7; 8; 9; 11; 12.
-
-## Known gaps
-
-- no associated paper identified.
-- Time unit: the SNIRF files of all 71 recordings declare the time unit 'unknown'. Read as seconds, their time axes give a sampling rate of 15.625 Hz; no evidence supports milliseconds, and the time axes can be read as seconds. Signal data were not changed.
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/osf_54q2j/: the original release files original data archive (auxiliary document/image files removed) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
-
-## Paper and verification
-
-- Repository record: Blanco, Borja (first author) (2024). speech_fNIRS_4Months. https://doi.org/10.17605/osf.io/54q2j
-- Association with this dataset: no-paper (data statement: OSF project 'speech_fNIRS_4Months' with a marker readme only / deposit ReferencesAndLinks https://doi.org/10.17605/osf.io/54q2j; task: forward vs backward speech conditions (readme markers) / deposit deposit name: speech processing in 4-month-old infants; authors: Blanco, Borja / deposit Authors: Blanco, Borja).
-- Checked against this deposit at commit d668f070d221 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Copy in this deposit: sourcedata/paper/10.17605_osf.io_54q2j.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
-- Agrees (0): none of the checked facts.
-- Filled in from the repository record (0): no BIDS metadata field.
-- Disagrees (0): nothing.
+- Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
+- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.

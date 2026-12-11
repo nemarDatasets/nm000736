@@ -1,0 +1,12 @@
+{
+  "Name": "NeuralReport QC derivatives for speech_fNIRS_4Months: fNIRS study of speech at 4 months",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
+    }
+  ]
+}
