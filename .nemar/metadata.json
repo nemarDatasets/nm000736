@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months: fNIRS study of speech at 4 months",
-  "description": "A BIDS-NIRS conversion of a functional near-infrared spectroscopy (fNIRS) dataset on speech processing in 4-month-old infants. It contains 143 SNIRF recordings from 71 participants, with forward versus backward speech conditions. Data were recorded with continuous-wave raw intensity at 760 and 850 nm.",
-  "methods_description": "Continuous-wave fNIRS was recorded at 760 and 850 nm with a sampling rate of about 15.6 Hz in 4-month-old infants listening to speech stimuli. Original SNIRF files were converted to BIDS without filtering, resampling, or rescaling. Probe layouts are 2D only, and events were derived from the stimulus groups.",
+  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset recording speech processing in 71 four-month-old infants at the Basque Center on Cognition, Brain and Language. Recordings use 48 optical channels (24 source-detector pairs, two wavelengths) sampled at 15.625 Hz. The dataset supports research on early functional brain adaptations to speech, including in bilingual infants.",
+  "methods_description": "Continuous-wave fNIRS was recorded in infants with 24 source-detector pairs at two wavelengths and a 15.625 Hz sampling rate during a speech task. Data were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling. One duplicate recording was removed, and acquisition dates were coarsened.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,16 +16,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "speech perception"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "infants"
+      "term": "Infant",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+    },
+    {
+      "term": "speech processing"
+    },
+    {
+      "term": "bilingualism"
     },
     {
       "term": "language development"
-    },
-    {
-      "term": "near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -43,6 +51,11 @@
       "identifier": "https://nemar.org/dataset/nm000736",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1111/desc.13572",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -51,20 +64,18 @@
     "nirs"
   ],
   "sizes": [
-    "3.31 GB (293 files)"
+    "3.97 GB (364 files)"
   ],
   "formats": [
+    ".html",
     ".json",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
-    ".rtf",
     ".sh",
     ".snirf",
     ".tsv",
     ".txt",
     ".yml"
   ],
-  "source_hash": "992cc4825fe80f2557ec1554b411377889de619e7b1efeae60310775bab9a168"
+  "source_hash": "5843548d2681f817e2c74ecdbe4d305f3309f17c4f1f9b4cbfcdb3742d9caab9"
 }
