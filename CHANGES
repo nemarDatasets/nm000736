@@ -1,4 +1,4 @@
-1.0.17 2026-12-11
+1.0.17 2026-12-12
   - Name set to "speech_fNIRS_4Months: fNIRS study of speech at 4 months" with matching README heading and .nemar/metadata.json title.
   - Pinned exact versioned SourceDatasets DOI (10.17605/osf.io/54q2j, Version 2024-07-12) and creator metadata.
   - Quarantined and removed 223 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
