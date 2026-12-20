@@ -40,7 +40,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and subject crosswalk tables are omitted from `sourcedata/` and remain available at the cited upstream DOI.
 
 ## Directory layout
-- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-speech_events.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-*/nirs/`: 71 infant subject directories containing `*_task-speech_nirs.snirf`, `*_task-speech_nirs.json`, `*_task-speech_channels.tsv`, `*_task-speech_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `sourcedata/`: upstream provenance note (`sourcedata/README`) and source license note (`sourcedata/LICENCE-source.txt`).
 - `code/`: BIDS-NIRS conversion and validation scripts.
