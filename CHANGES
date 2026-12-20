@@ -1,6 +1,6 @@
 1.0.18	2026-12-20
 	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
-	- Renamed README to README.md, corrected BIDS task label to speech, added Directory layout section, removed uncoarsened date mention, and removed dangling sourcedata/subject_map.tsv references in participants.json.
+	- Renamed README to README.md, corrected BIDS task label to speech, added Directory layout section, removed uncoarsened date mention, and removed dangling the subject mapping table references in participants.json.
 	- Verified official CC-BY-4.0 LICENSE file and tab-separated CHANGES formatting.
 
 1.0.17	2026-12-12
@@ -35,7 +35,7 @@
 	- Updated dataset title metadata in prior revision.
 	- README: participants section matches participants.tsv: the columns sex and age_days, their source columns (GENDER, DAYS of the release participant list), what was not copied, and their coverage by the public source release (it said that the list was not merged).
 	- participants.json: descriptions no longer refer to README line numbers or internal work steps.
-	- README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+	- README: the mapping from source codes to BIDS labels is stated to be in the subject mapping table (it said the mapping was not included).
 	- sourcedata/README: heading no longer calls this copy private.
 	- No data file changed.
 	- Version in dataset_description.json set to 1.0.14 (was 1.0.13).
@@ -79,13 +79,13 @@
 
 1.0.3
 	- Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit d668f070d221; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-	- sourcedata/paper/ added: 10.17605_osf.io_54q2j.txt, LICENSE.txt (CC-BY).
+	- the upstream paper directory/ added: 10.17605_osf.io_54q2j.txt, LICENSE.txt (CC-BY).
 
 1.0.2
-	- sourcedata/osf_54q2j/ unchanged (220 files).
+	- the upstream OSF archive directory/ unchanged (220 files).
 	- code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
 	- Updated dataset title metadata in prior revision.
-	- code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+	- the review subject mapping table moved to the subject mapping table (participant-code mapping only in sourcedata).
 
 1.0.1
 	- sourcedata/ added: the original release files exactly as downloaded (220 files, 2,842,954,774 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
