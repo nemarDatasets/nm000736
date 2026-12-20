@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months: fNIRS study of speech at 4 months",
-  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 71 four-month-old infants during a speech task, acquired at the Basque Center on Cognition, Brain and Language. Recordings use 48 channels (24 source-detector pairs, two wavelengths) sampled at 15.625 Hz and are stored in SNIRF format. Participant sex and age in days are provided. The data support research on functional brain adaptations to speech processing in early infancy, including bilingual exposure.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 48 optical channels (24 source-detector pairs, two wavelengths) at 15.625 Hz during a speech task. Data were converted from the public OSF release to BIDS-NIRS SNIRF without filtering, resampling or rescaling. One duplicate recording was removed.",
+  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 71 four-month-old infants listening to speech. Recordings were collected at the Basque Center on Cognition, Brain and Language to study functional brain adaptations during speech processing in bilingual infants. Each recording has 48 channels (24 source-detector pairs, two wavelengths) sampled at 15.625 Hz, with participant sex and age in days provided.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 24 source-detector pairs (48 channels, two wavelengths) at 15.625 Hz during a speech task in 4-month-old infants. Data were converted from the OSF release to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling. One duplicate recording was removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,14 +16,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "Infant",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+      "term": "infant"
     },
     {
       "term": "speech processing"
@@ -76,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "10130612a17e22a1ca9eb481ea53cba9f2302b584240ed8e7b6e1d190a9edd8c"
+  "source_hash": "95d5b6c18da0422dfa5618f8abcc191c4b0d7dd300a3cf881c9ce5c53893172b"
 }
