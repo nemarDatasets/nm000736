@@ -1,91 +1,96 @@
-1.0.17 2026-12-12
-  - Name set to "speech_fNIRS_4Months: fNIRS study of speech at 4 months" with matching README heading and .nemar/metadata.json title.
-  - Pinned exact versioned SourceDatasets DOI (10.17605/osf.io/54q2j, Version 2024-07-12) and creator metadata.
-  - Quarantined and removed 223 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
-  - Coarsened MeasurementDate to YYYY-01-01 across 71 SNIRF recording header(s) without modifying optical time-series samples.
-  - Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
+1.0.18	2026-12-20
+	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
+	- Renamed README to README.md, corrected BIDS task label to speech, added Directory layout section, removed uncoarsened date mention, and removed dangling sourcedata/subject_map.tsv references in participants.json.
+	- Verified official CC-BY-4.0 LICENSE file and tab-separated CHANGES formatting.
 
-1.0.16 2026-12-02
-  - Restored descriptive dataset Name 'speech_fNIRS_4Months: fNIRS study of speech at 4 months' and matching README title.
-  - Reconciled README, participants.json, participants.tsv, and sourcedata/README after removing speech_participant_list.xlsx and the two QA PDFs from sourcedata/.
-  - removed 3 auxiliary document/image/debris file(s).
-  - generated factual overview section from dataset metadata.
-  - repaired false no-licence boilerplate for open SPDX licence.
-  - updated sourcedata provenance note in README.
-  - removed stale file references from README.
-  - updated sourcedata provenance note in sourcedata/README.
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+1.0.17	2026-12-12
+	- Name set to "speech_fNIRS_4Months: fNIRS study of speech at 4 months" with matching README heading and .nemar/metadata.json title.
+	- Pinned exact versioned SourceDatasets DOI (10.17605/osf.io/54q2j, Version 2024-07-12) and creator metadata.
+	- Quarantined and removed 223 non-BIDS sourcedata/code clutter file(s) at HEAD and added .gitattributes keeping text/HTML metadata in regular Git.
+	- Coarsened MeasurementDate to YYYY-01-01 across 71 SNIRF recording header(s) without modifying optical time-series samples.
+	- Added sanitized 4-file derivatives/neuralreport/ quality-control summary in regular Git.
 
-1.0.15 2026-12-01
-  - Enrichment: Name 'speech_fNIRS_4Months: fNIRS study of speech at 4 months' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+1.0.16	2026-12-02
+	- Restored descriptive dataset Name 'speech_fNIRS_4Months: fNIRS study of speech at 4 months' and matching README title.
+	- Reconciled README, participants.json, participants.tsv, and sourcedata/README after removing speech_participant_list.xlsx and the two QA PDFs from sourcedata/.
+	- removed 3 auxiliary document/image/debris file(s).
+	- generated factual overview section from dataset metadata.
+	- repaired false no-licence boilerplate for open SPDX licence.
+	- updated sourcedata provenance note in README.
+	- removed stale file references from README.
+	- updated sourcedata provenance note in sourcedata/README.
+	- Version in dataset_description.json set to 1.0.16 (was 1.0.15).
 
-1.0.14 2026-11-30
-  - Updated dataset title metadata in prior revision.
-  - README: participants section matches participants.tsv: the columns sex and age_days, their source columns (GENDER, DAYS of the release participant list), what was not copied, and their coverage by the public source release (it said that the list was not merged).
-  - participants.json: descriptions no longer refer to README line numbers or internal work steps.
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
-  - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+1.0.15	2026-12-01
+	- Enrichment: Name 'speech_fNIRS_4Months: fNIRS study of speech at 4 months' -> author title.
+	- Enrichment: SourceDatasets DOI bare.
+	- Enrichment: HowToAcknowledge citation.
+	- Enrichment: README citation section.
+	- Enrichment: README licence/ethics status.
+	- Enrichment: README at-a-glance.
+	- Enrichment: removed 3 doc/image files.
+	- Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+
+1.0.14	2026-11-30
+	- Updated dataset title metadata in prior revision.
+	- README: participants section matches participants.tsv: the columns sex and age_days, their source columns (GENDER, DAYS of the release participant list), what was not copied, and their coverage by the public source release (it said that the list was not merged).
+	- participants.json: descriptions no longer refer to README line numbers or internal work steps.
+	- README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+	- sourcedata/README: heading no longer calls this copy private.
+	- No data file changed.
+	- Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+	- sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
 1.0.12
-  - Version 1.0.12 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+	- Version 1.0.12 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.11
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
+	- README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
+	- dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
 1.0.10
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+	- Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.9
-  - Documented the time unit of recordings whose SNIRF files declare it as 'unknown' (read as seconds) in Known gaps; signal data were not changed
+	- Documented the time unit of recordings whose SNIRF files declare it as 'unknown' (read as seconds) in Known gaps; signal data were not changed
 
 1.0.8
-  - Updated dataset title metadata in prior revision.
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+	- Updated dataset title metadata in prior revision.
+	- GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.7
-  - In 1 document under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized"; all other content is unchanged.
+	- In 1 document under sourcedata/, document-author properties that named persons who are not listed authors were replaced by the neutral placeholder "anonymized"; all other content is unchanged.
 
 1.0.6
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+	- Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
 1.0.5
-  - Track 2 wave DCE follow-up (Bruno 2026-11-11), additions only: payload kinds that the earlier wave DCE commit did not add; nothing already in the deposit was changed.
-  - derivatives/fnirs-montage/: fNIRS montage derivative added (150 text file(s), checked against its MANIFEST.sha256 and the montage QA).
-  - 1 events.json file(s): Levels of the "trial_type" column added (11 code(s)); existing Levels kept.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json, entry 1 of "followups" (the earlier record kept as it was).
+	- Track 2 wave DCE follow-up (Bruno 2026-11-11), additions only: payload kinds that the earlier wave DCE commit did not add; nothing already in the deposit was changed.
+	- derivatives/fnirs-montage/: fNIRS montage derivative added (150 text file(s), checked against its MANIFEST.sha256 and the montage QA).
+	- 1 events.json file(s): Levels of the "trial_type" column added (11 code(s)); existing Levels kept.
+	- Provenance (inputs, sha256s, code version): code/track2/wave_dce.json, entry 1 of "followups" (the earlier record kept as it was).
 
 1.0.4
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - participants.tsv: column(s) sex, age_days added from per-participant source tables; descriptions in participants.json.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+	- Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
+	- participants.tsv: column(s) sex, age_days added from per-participant source tables; descriptions in participants.json.
+	- Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.3
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit d668f070d221; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.17605_osf.io_54q2j.txt, LICENSE.txt (CC-BY).
+	- Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit d668f070d221; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+	- sourcedata/paper/ added: 10.17605_osf.io_54q2j.txt, LICENSE.txt (CC-BY).
 
 1.0.2
-  - sourcedata/osf_54q2j/ unchanged (220 files).
-  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - Updated dataset title metadata in prior revision.
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+	- sourcedata/osf_54q2j/ unchanged (220 files).
+	- code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+	- Updated dataset title metadata in prior revision.
+	- code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (220 files, 2,842,954,774 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot 911207ec88, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+	- sourcedata/ added: the original release files exactly as downloaded (220 files, 2,842,954,774 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
+	- code/ added: converter snapshot 911207ec88, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+	- code/qc/ added: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
 
 1.0.0
-  - Initial private NEMAR copy.
+	- Initial private NEMAR copy.

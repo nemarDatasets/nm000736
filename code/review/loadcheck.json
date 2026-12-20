@@ -1772,7 +1772,7 @@
   {
    "file": "sub-5765/nirs/sub-5765_task-speech_nirs.snirf",
    "warnings": [
-    "Did not find any events.tsv associated with sub-5765_task-speech.\n\nThe search strings were:\n/voyager/ceph/groups/sdp190/"
+    "Did not find any events.tsv associated with sub-5765_task-speech.\n\nThe search strings were:\n<PATH_TO_DATA>"
    ],
    "n_ch": 48,
    "types": {

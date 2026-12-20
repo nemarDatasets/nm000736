@@ -9,7 +9,7 @@
     "C": {
      "base": "06dbe4adfc171f11fed74ee67e06cdee64ebd697",
      "json_sha256": "a02aeb1d4f7591d64c52215eec1f09e28a4daed431d66edb9a114a6cdcbe0f6b",
-     "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000736.json",
+     "path": "<PATH_TO_DATA>",
      "ready_sha256": "30ad41a6128a6a268c672a7c559ba74be14ca3499b07b440bc0480ed803a5f04"
     },
     "D": {
@@ -169,10 +169,10 @@
       "derivatives/fnirs-montage/sub-5765/nirs/sub-5765_space-fsaverage_optodes.tsv": "4fa5d67d90dedf9c84a1390ca2565a46021f6dbfcbe796ceb5d2c36138d21311"
      },
      "manifest_sha256": "2cbeb7f0cc7421c3c3c4e9ba03f17f9c4fc1b9f3fcb02c7443753bef5de31259",
-     "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/geom_d0_1111/prod/nm000736",
+     "path": "<PATH_TO_DATA>",
      "qa": {
       "detail": "PASS entry tiers ['T5'] (entry code geomd0_v35, utc 2026-11-12T01:41:24Z, status final under the revised rule: every READY tree of this code )",
-      "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+      "pass_json": "<PATH_TO_DATA>",
       "pass_json_sha256": "1be6b7e8b038c1072dbb29c8f0f373c0c993f5e6dbc2556591bbc0ec6bffbb05",
       "state": "pass"
      },
@@ -249,7 +249,7 @@
      "n_files": 150,
      "qa": {
       "detail": "PASS entry tiers ['T5'] (entry code geomd0_v35, utc 2026-11-12T01:41:24Z, status final under the revised rule: every READY tree of this code )",
-      "pass_json": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/montage_qa_1111/PASS.json",
+      "pass_json": "<PATH_TO_DATA>",
       "pass_json_sha256": "1be6b7e8b038c1072dbb29c8f0f373c0c993f5e6dbc2556591bbc0ec6bffbb05",
       "state": "pass"
      },
@@ -268,7 +268,7 @@
   "E": {
    "base": "cd14a24d33dc",
    "json_sha256": "d81e97920d12dea97686641ba1571c99743bc9ba98f1767704dcc4427bc50bd2",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_e_1111/participants/nm000736.tsv",
+   "path": "<PATH_TO_DATA>",
    "ready_sha256": "ff8b01fdc313da7e5c0b4dc20cec58305a76eb7e60533ad9aa96511e145d94c3",
    "tsv_sha256": "c14d4b03b9f9cb394e98af302c613d39d0d94438b1e1ef4f20ada29b43c42375"
   }

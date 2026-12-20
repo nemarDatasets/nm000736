@@ -1,7 +1,7 @@
 {
  "cid": "osf:54q2j",
  "code": "census-2026-11-04c",
- "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/54q2j",
+ "target_dir": "<PATH_TO_DATA>",
  "time": "2026-11-04T13:56:35Z",
  "recordings": [
   {

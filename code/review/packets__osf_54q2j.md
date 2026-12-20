@@ -1,9 +1,9 @@
 # Review packet: osf_54q2j
 
 - cid: osf:54q2j | family: snirf | census format: nirs; snirf | device: unknown | licence: CC-BY-4.0 | census hours 21.52 | census participants unknown
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_54q2j/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids (commit 911207ec88)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/911207ec88/scripts/fnirs_bids/configs/osf_54q2j.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit 911207ec88)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json
