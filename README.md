@@ -1,8 +1,8 @@
-# speech_fNIRS_4Months: fNIRS study of speech at 4 months
+# speech_fNIRS_4Months (osf:54q2j)
 
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "speech_fNIRS_4Months" (`10.17605/osf.io/54q2j`, Version `2024-07-12`, https://osf.io/54q2j/). This BIDS-NIRS conversion includes 71 infant participants and 71 unique fNIRS SNIRF recordings (`task-speech`, 48 channels: 24 source-detector pairs across two wavelengths at 15.625 Hz; `MeasurementDate` coarsened to `2024-01-01` (day and month set to 01 January)). One duplicate upstream file sharing an identical signal fingerprint was omitted so each recording is unique. `participants.tsv` contains `participant_id`, `sex` (`M`/`F`/`n/a`), and `age_days` (age in days, `n/a` where missing from the source table), derived directly from columns `GENDER` and `DAYS` of the upstream `CC-BY-4.0` OSF spreadsheet `speech_participant_list.xlsx` while omitting all free-text `NOTES` and internal codes. Redundant `.mat`/`.nirs`/`.rtf` files and `the subject mapping table` are omitted.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "speech_fNIRS_4Months" (`10.17605/osf.io/54q2j`, Version `2024-07-12`, https://osf.io/54q2j/). This BIDS-NIRS conversion includes 71 infant participants and 71 unique fNIRS SNIRF recordings (`task-speech`, 48 channels: 24 source-detector pairs across two wavelengths at 15.625 Hz (15.63 Hz); `MeasurementDate` coarsened to `2024-01-01` (day and month set to 01 January)). One duplicate upstream file sharing an identical signal fingerprint was omitted so each recording is unique. `participants.tsv` contains `participant_id`, `sex` (`M`/`F`/`n/a`), and `age_days` (age in days, `n/a` where missing from the source table), derived directly from columns `GENDER` and `DAYS` of the upstream `CC-BY-4.0` OSF spreadsheet `speech_participant_list.xlsx` while omitting all free-text `NOTES` and internal codes. Redundant `.mat`/`.nirs`/`.rtf` files and `the subject mapping table` are omitted.
 
 ## Source and citation
 
@@ -22,7 +22,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **SNIRF recordings**: 71 files (`21.52` hours total)
 - **BIDS task labels**: `speech` (`task-speech`)
 - **Channels per recording**: 48 optical channels (2 wavelengths)
-- **Sampling frequency**: 15.625 Hz
+- **Sampling frequency**: 15.625 Hz (15.63 Hz)
 - **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened so no day-level acquisition dates are retained)
 
 ## Licence and ethics
