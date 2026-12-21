@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months (osf:54q2j)",
-  "description": "A BIDS-NIRS conversion of a continuous-wave fNIRS dataset recorded from 71 four-month-old infants during speech processing. Recordings use 48 optical channels (24 source-detector pairs, two wavelengths) sampled at 15.625 Hz. The data support research on functional brain adaptations to speech in early infancy, including bilingual development.",
-  "methods_description": "Continuous-wave fNIRS recorded in 4-month-old infants during a speech task (task-speech), with 24 source-detector pairs at two wavelengths and a sampling rate of 15.625 Hz. Data were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling. The study was approved by the BCBL ethics committee.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 71 four-month-old infants during speech processing, collected at the Basque Center on Cognition, Brain and Language. The data support research on functional brain adaptations to speech in infants, including bilingual infants. This BIDS-NIRS release converts the original OSF deposit to SNIRF format with 48 channels sampled at 15.625 Hz.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 24 source-detector pairs at two wavelengths (48 channels) at 15.625 Hz during a speech task in 4-month-old infants. Recordings were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,14 +16,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Infant",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007223"
+      "term": "infant"
     },
     {
       "term": "speech processing"
@@ -33,6 +26,11 @@
     },
     {
       "term": "language development"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -76,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "52e24c1e334b3c986ed774d8d46a8d504f6d6ce9abaf0e45e999dfb458d90f50"
+  "source_hash": "a89a40225511bc6b13e9a13423ae4d1a07338003ca9d35ac81832a8ad268f8a4"
 }
