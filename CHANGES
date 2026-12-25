@@ -2,6 +2,7 @@
 	- README no longer describes sourcedata/ files that are not in this copy.
 	- Added an Events section: marker meanings, the one recording without markers, and the value column, which is the source stimulus amplitude and not a condition code.
 	- Replaced the paraphrased ethics statement in the README with the exact quote recorded in dataset_description.json.
+	- Replaced a personal contact address in the conversion scripts with a placeholder.
 
 1.0.18	2026-12-20
 	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
