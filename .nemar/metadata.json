@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months (osf:54q2j)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 71 four-month-old infants during speech processing, collected at the Basque Center on Cognition, Brain and Language. The data support research on functional brain adaptations to speech in infants, including bilingual infants. This BIDS-NIRS release converts the original OSF deposit to SNIRF format with 48 channels sampled at 15.625 Hz.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 24 source-detector pairs at two wavelengths (48 channels) at 15.625 Hz during a speech task in 4-month-old infants. Recordings were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 71 four-month-old infants during a speech processing task. Data were collected at the Basque Center on Cognition, Brain and Language (BCBL) to study functional brain adaptations to speech in bilingual infants. Each recording has 48 channels (24 source-detector pairs, two wavelengths) sampled at 15.625 Hz, and participant sex and age in days are provided.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 48 optical channels (24 source-detector pairs, two wavelengths) at 15.625 Hz while infants performed a speech task. Recordings were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling. One duplicate file was removed, and acquisition dates were coarsened.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,12 +25,12 @@
       "term": "bilingualism"
     },
     {
-      "term": "language development"
-    },
-    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "a89a40225511bc6b13e9a13423ae4d1a07338003ca9d35ac81832a8ad268f8a4"
+  "source_hash": "5032028d553902547bfe5d8b1540e75d2ec621ec911e87f1764caf3b981f5c1c"
 }
