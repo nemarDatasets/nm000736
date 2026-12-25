@@ -1,9 +1,0 @@
-# Source provenance
-
-- Source title: speech_fNIRS_4Months
-- Source DOI: https://doi.org/10.17605/osf.io/54q2j (Version `2024-07-12`)
-- Source URL: https://osf.io/54q2j/
-- Creators (repository metadata): Blanco, Borja
-- Licence: CC-BY-4.0
-
-Original upstream archives, non-BIDS native files, auxiliary documents, and subject-mapping crosswalks are omitted from `sourcedata/` in this BIDS deposit and remain available from the upstream repository above.
