@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months (osf:54q2j)",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 71 four-month-old infants during a speech processing task. Data were collected at the Basque Center on Cognition, Brain and Language (BCBL) to study functional brain adaptations to speech in bilingual infants. Each recording has 48 channels (24 source-detector pairs, two wavelengths) sampled at 15.625 Hz, and participant sex and age in days are provided.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 48 optical channels (24 source-detector pairs, two wavelengths) at 15.625 Hz while infants performed a speech task. Recordings were converted to SNIRF/BIDS-NIRS without filtering, resampling, or rescaling. One duplicate file was removed, and acquisition dates were coarsened.",
+  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of 71 four-month-old infants recorded during a speech-processing task at the Basque Center on Cognition, Brain and Language. Recordings used 48 channels at 15.625 Hz and include forward and backward speech conditions. This BIDS-NIRS (SNIRF) conversion was derived from the public OSF release and was used to study functional brain adaptations to speech in bilingual infants.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 24 source-detector pairs at two wavelengths (48 channels) and a sampling rate of 15.625 Hz while infants listened to forward and backward speech. Stimulus markers were recorded simultaneously with EEG. The data were converted to BIDS-NIRS SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,12 @@
       "term": "fNIRS"
     },
     {
-      "term": "infant"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "infants"
     },
     {
       "term": "speech processing"
@@ -25,12 +30,7 @@
       "term": "bilingualism"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "SNIRF"
+      "term": "language development"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5032028d553902547bfe5d8b1540e75d2ec621ec911e87f1764caf3b981f5c1c"
+  "source_hash": "d50a496d8f66f3edfd9b7dfdda9e4fedd4bbd25a33883c0ae0f6ba8d79d74e50"
 }
