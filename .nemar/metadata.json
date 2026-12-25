@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months (osf:54q2j)",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of 71 four-month-old infants recorded during a speech-processing task at the Basque Center on Cognition, Brain and Language. Recordings used 48 channels at 15.625 Hz and include forward and backward speech conditions. This BIDS-NIRS (SNIRF) conversion was derived from the public OSF release and was used to study functional brain adaptations to speech in bilingual infants.",
-  "methods_description": "Continuous-wave fNIRS was recorded with 24 source-detector pairs at two wavelengths (48 channels) and a sampling rate of 15.625 Hz while infants listened to forward and backward speech. Stimulus markers were recorded simultaneously with EEG. The data were converted to BIDS-NIRS SNIRF without filtering or resampling.",
+  "description": "A BIDS-NIRS release of continuous-wave fNIRS recordings from 71 four-month-old infants, collected at the Basque Center on Cognition, Brain and Language during a speech-processing task. The task contrasted forward and backward speech, and recordings were made with 48 optical channels (24 source-detector pairs, two wavelengths) at 15.625 Hz. The data accompany a study of functional brain adaptations to speech in bilingual infants.",
+  "methods_description": "Continuous-wave fNIRS was recorded with 48 channels (24 source-detector pairs, two wavelengths) at 15.625 Hz while infants listened to forward and backward speech. Events are marker codes, with 2 for forward speech and 6 for backward speech. Recordings were converted to SNIRF/BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,9 +16,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "infants"
@@ -74,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "d50a496d8f66f3edfd9b7dfdda9e4fedd4bbd25a33883c0ae0f6ba8d79d74e50"
+  "source_hash": "51b4b62d61495fc67a9b090dc9714364df2bfa9127673b84d63a92bfa38efa5c"
 }
