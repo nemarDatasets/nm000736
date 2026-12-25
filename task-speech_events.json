@@ -24,6 +24,6 @@
     }
   },
   "value": {
-    "Description": "Stimulus amplitude / marker value as stored in the source file"
+    "Description": "Stimulus amplitude stored in the source file; 1.0 for every event and not a condition code (the marker number is in trial_type)."
   }
 }

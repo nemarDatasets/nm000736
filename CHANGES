@@ -1,5 +1,10 @@
+1.0.19	2026-12-25
+	- README no longer describes sourcedata/ files that are not in this copy.
+	- Added an Events section: marker meanings, the one recording without markers, and the value column, which is the source stimulus amplitude and not a condition code.
+	- Replaced the paraphrased ethics statement in the README with the exact quote recorded in dataset_description.json.
+
 1.0.18	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
 	- Renamed README to README.md, corrected BIDS task label to speech, added Directory layout section, removed uncoarsened date mention, and removed dangling the subject mapping table references in participants.json.
 	- Verified official CC-BY-4.0 LICENSE file and tab-separated CHANGES formatting.
