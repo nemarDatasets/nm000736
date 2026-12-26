@@ -4,6 +4,7 @@
 	- SourceDatasets URL set to https://osf.io/54q2j.
 	- participants.json: descriptions corrected for participant_id and for the source spreadsheet, which is not part of this copy.
 	- Quality-control report documents use the current dataset title; identifiers of unrelated datasets removed from code/.
+	- Added task-speech_nirs.json with the device manufacturer and model reported in the preprint.
 	- No recording, channel or event file changed.
 
 1.0.19	2026-12-25

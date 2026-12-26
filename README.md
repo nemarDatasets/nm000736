@@ -24,6 +24,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **SNIRF recordings**: 71 files (`21.52` hours total)
 - **BIDS task labels**: `speech` (`task-speech`)
 - **Channels per recording**: 48 optical channels (2 wavelengths)
+- **Device**: NIRScout (NIRx Medical Technologies), 8 sources and 12 detectors, 760 and 850 nm, as described in the preprint (https://doi.org/10.1101/2024.01.26.577342)
 - **Sampling frequency**: 15.625 Hz (15.63 Hz)
 - **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened so no day-level acquisition dates are retained)
 
@@ -45,7 +46,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Known source issues
 
 - The source files for infant codes 5302 and 5313 contain the same signal, although the source participant list describes two different infants. Only `sub-5302` is included. The source does not say which infant the signal belongs to, so the `sex` and `age_days` values of `sub-5302` (those listed for code 5302) are uncertain.
-- The source release files the processed data of 14 recordings in a folder named `discarded`. Thirteen of them are included here because their SNIRF files are part of the release: `sub-5179`, `sub-5191`, `sub-5195`, `sub-5215`, `sub-5232`, `sub-5302`, `sub-5310`, `sub-5341`, `sub-5351`, `sub-5553`, `sub-5620`, `sub-5721` and `sub-5765`. The fourteenth is the omitted code 5313. Consider excluding them when reproducing the published analysis.
+- The source release files the processed data of 14 recordings in a folder named `discarded`. Thirteen of them are included here because their SNIRF files are part of the release: `sub-5179`, `sub-5191`, `sub-5195`, `sub-5215`, `sub-5232`, `sub-5302`, `sub-5310`, `sub-5341`, `sub-5351`, `sub-5553`, `sub-5620`, `sub-5721` and `sub-5765`. The fourteenth is the omitted code 5313. The preprint reports that fourteen infants were excluded for insufficient data quality. Consider excluding these recordings when reproducing the published analysis.
 
 ## Conversion and provenance notes
 
@@ -53,7 +54,7 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and the participant spreadsheet are omitted; the source release remains available at the cited upstream DOI.
 
 ## Directory layout
-- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-speech_events.json`: BIDS root metadata and official CC-BY-4.0 license text.
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-speech_events.json`, `task-speech_nirs.json`: BIDS root metadata and official CC-BY-4.0 license text.
 - `sub-*/nirs/`: 71 infant subject directories containing `*_task-speech_nirs.snirf`, `*_task-speech_nirs.json`, `*_task-speech_channels.tsv`, `*_task-speech_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `code/`: BIDS-NIRS conversion and validation scripts.
 - `derivatives/neuralreport/` and `derivatives/fnirs-montage/`: automated signal-quality report and optode montage coordinates.
