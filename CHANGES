@@ -1,7 +1,7 @@
 1.0.21	2026-12-26
-	- SNIRF files: rewrote all 71 files in full, which removes an unused leftover copy of a coarsened MeasurementDate value from the file bytes. Every stored dataset and attribute, including the optical time series, is unchanged.
-	- README: added the preprint sentence on written informed consent and described the date handling.
-	- Regenerated the quality-control report from the rewritten SNIRF files.
+	- Rewrote all 71 SNIRF files so that no leftover date bytes remain; every stored value is unchanged.
+	- README: added the written consent sentence and described the date handling.
+	- Regenerated the quality-control report.
 
 1.0.20	2026-12-26
 	- README: added a Known source issues section on the signal shared by source codes 5302 and 5313 and on the recordings that the source release files under "discarded".
