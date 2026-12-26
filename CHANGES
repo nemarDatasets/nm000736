@@ -99,7 +99,7 @@
 	- Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.3
-	- Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit d668f070d221; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+	- Paper/report match (Bruno 2026-11-08): removed internal paper-match logs (match.json: the facts-lane match made against commit d668f070d221; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
 	- the upstream paper directory/ added: 10.17605_osf.io_54q2j.txt, LICENSE.txt (CC-BY).
 
 1.0.2
