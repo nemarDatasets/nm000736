@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months (osf:54q2j)",
-  "description": "A BIDS-NIRS (SNIRF) conversion of a continuous-wave fNIRS dataset recorded during speech processing in 4-month-old infants, including bilingual infants, at the Basque Center on Cognition, Brain and Language. It contains 71 infant recordings acquired with a 48-channel NIRScout system while infants listened to forward and backward speech. Participant sex and age in days, event markers and optode montage information are provided.",
-  "methods_description": "Recordings were acquired with a NIRScout system (NIRx) using 8 sources and 12 detectors at 760 and 850 nm, forming 48 channels sampled at 15.625 Hz. Infants performed a speech task with forward and backward speech conditions. The data were converted to SNIRF without filtering, resampling or rescaling.",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 71 four-month-old infants listening to forward and backward speech. Data were acquired with a NIRScout system (48 channels, 760 and 850 nm, 15.625 Hz) at the Basque Center on Cognition, Brain and Language to study functional brain adaptations to speech in bilingual infants. The release includes SNIRF files, events, optode montages, participant sex and age in days, and automated quality-control derivatives.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout device using 8 sources and 12 detectors (24 source-detector pairs, 48 channels) at 760 and 850 nm, sampled at 15.625 Hz. Infants heard forward and backward speech during the task-speech paradigm. Recordings were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,10 +22,10 @@
       "term": "infant"
     },
     {
-      "term": "bilingualism"
+      "term": "speech processing"
     },
     {
-      "term": "speech perception"
+      "term": "bilingualism"
     },
     {
       "term": "language development"
@@ -55,7 +55,7 @@
     {
       "identifier": "10.1101/2024.01.26.577342",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -64,7 +64,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.97 GB (364 files)"
+    "4.63 GB (435 files)"
   ],
   "formats": [
     ".html",
@@ -77,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "14eb60600c11351e6aa998baf55975f54cb391ebc3231799db7b5853035d5e1d"
+  "source_hash": "ddfc476b1b7c19495fb991136383ff512a87fb7521db71212d1e61c4010f80d7"
 }
