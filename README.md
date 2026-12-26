@@ -37,6 +37,11 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 
 - `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, and `report.html`) tracked in regular Git under the dataset's `CC-BY-4.0` licence; `derivatives/fnirs-montage/` holds optode montage coordinates.
 
+
+## Experiment
+
+This study investigates how 4-month-old infants process natural speech compared with time-reversed (backward) speech using continuous-wave fNIRS during a passive listening paradigm (forward vs. backward speech blocks; see Blanco et al., Developmental Science, https://doi.org/10.1111/desc.13572 and preprint https://doi.org/10.1101/2024.01.26.577342 for full stimulus language, block timing, and infant state details).
+
 ## Events
 
 - 70 of the 71 recordings have an `*_events.tsv` file (20,180 events). The recording of `sub-5765` has no stimulus markers in the source, so it has none.
@@ -55,6 +60,6 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-speech_events.json`, `task-speech_nirs.json`: BIDS root metadata and official CC-BY-4.0 license text.
-- `sub-*/nirs/`: 71 infant subject directories containing `*_task-speech_nirs.snirf`, `*_task-speech_nirs.json`, `*_task-speech_channels.tsv`, `*_task-speech_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sub-*/nirs/`: 71 infant subject directories containing `*_task-speech_nirs.snirf`, `*_task-speech_nirs.json`, `*_task-speech_channels.tsv`, `*_task-speech_events.tsv` (70 recordings; `sub-5765` has no stimulus markers in the source and therefore no events file), `*_optodes.tsv`, and `*_coordsystem.json`.
 - `code/`: BIDS-NIRS conversion and validation scripts.
 - `derivatives/neuralreport/` and `derivatives/fnirs-montage/`: automated signal-quality report and optode montage coordinates.
