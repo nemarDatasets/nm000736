@@ -26,12 +26,12 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 - **Channels per recording**: 48 optical channels (2 wavelengths)
 - **Device**: NIRScout (NIRx Medical Technologies), 8 sources and 12 detectors, 760 and 850 nm, as described in the preprint (https://doi.org/10.1101/2024.01.26.577342)
 - **Sampling frequency**: 15.625 Hz (15.63 Hz)
-- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened so no day-level acquisition dates are retained)
+- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened; each SNIRF file was rewritten in full so that no earlier date value remains in unused file space)
 
 ## Licence and ethics
 
 - **Licence**: Distributed under `CC-BY-4.0`, matching the open licence of the upstream release.
-- **Ethics**: "This study was carried out at the Basque Center on Cognition, Brain and Language (BCBL) and received approval from its local ethical committee." (quoted from the open-access preprint of the study, https://doi.org/10.1101/2024.01.26.577342; journal version: Blanco et al., Developmental Science, https://doi.org/10.1111/desc.13572). The preprint also states: "Parents were informed about the aim of the study, the experimental procedures, and their right to withdraw from the study at any moment".
+- **Ethics**: "This study was carried out at the Basque Center on Cognition, Brain and Language (BCBL) and received approval from its local ethical committee." (quoted from the open-access preprint of the study, https://doi.org/10.1101/2024.01.26.577342; journal version: Blanco et al., Developmental Science, https://doi.org/10.1111/desc.13572). The preprint also states: "Parents were informed about the aim of the study, the experimental procedures, and their right to withdraw from the study at any moment without providing a reason and with no negative consequences. Written informed consent was obtained from the parents prior to data acquisition."
 
 ## Quality-control derivatives
 
