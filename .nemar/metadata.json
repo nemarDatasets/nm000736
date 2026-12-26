@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months (osf:54q2j)",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 71 four-month-old infants who passively listened to forward (natural) and backward (time-reversed) speech. Data were acquired with a 48-channel NIRScout system (760 and 850 nm, 15.625 Hz) at the Basque Center on Cognition, Brain and Language. The dataset supports research on functional brain adaptations during speech processing in early infancy, including bilingual exposure.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout device (8 sources, 12 detectors, 24 source-detector pairs, 760 and 850 nm wavelengths, 15.625 Hz sampling) during a passive listening paradigm contrasting forward and backward speech blocks. Recordings were converted to SNIRF with event markers and optode montage information.",
+  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 71 four-month-old infants listening passively to forward (natural) and time-reversed (backward) speech. Data were acquired with a 48-channel NIRScout system at the Basque Center on Cognition, Brain and Language. The dataset supports study of functional brain adaptations during speech processing in early infancy, including bilingual infants.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout (8 sources, 12 detectors, 760 and 850 nm, 48 channels, 15.625 Hz) during a passive listening paradigm with forward and backward speech blocks. Recordings were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c8ded5894d8e45301f7390b236af1c91d35575bb7815ba72c9b2ff82f099fd2d"
+  "source_hash": "7084420b390366dabd919dacb4e75b9b1e8c45ef5cbf92bf00d809dd886fd65b"
 }
