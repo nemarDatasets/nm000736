@@ -19,14 +19,14 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Dataset summary (measured at HEAD)
 
 - **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
-- **Participants**: 71 (`participants.tsv` columns: `participant_id`, `sex`, `age_days`)
+- **Participants**: 71 (`participants.tsv` columns: `participant_id`, `age_days`, `sex`, `group`)
 - **Participant count reconciliation**: The upstream OSF archive contains 72 SNIRF files under 72 infant codes. Two of them (codes 5302 and 5313) hold the same signal, so one was kept, which gives 71 BIDS participants and 71 SNIRF recordings.
 - **SNIRF recordings**: 71 files (`21.52` hours total)
 - **BIDS task labels**: `speech` (`task-speech`)
 - **Channels per recording**: 48 optical channels (2 wavelengths)
 - **Device**: NIRScout (NIRx Medical Technologies), 8 sources and 12 detectors, 760 and 850 nm, as described in the preprint (https://doi.org/10.1101/2024.01.26.577342)
 - **Sampling frequency**: 15.625 Hz (15.63 Hz)
-- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened; each SNIRF file was rewritten in full so that no earlier date value remains in unused file space)
+- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened; each SNIRF file was rewritten in full so that no earlier date value remains in unused file space; `MeasurementTime` clock time is retained)
 
 ## Licence and ethics
 

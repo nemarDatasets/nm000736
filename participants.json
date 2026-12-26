@@ -14,5 +14,13 @@
       "F": "female"
     },
     "Source": "Per-participant values from speech_participant_list.xlsx (sheet 'Sheet1', column 'GENDER') of the public OSF release https://osf.io/54q2j (the spreadsheet is not part of this copy)."
+  },
+  "group": {
+    "Description": "Language group of the infant as given in the source table (column LANGUAGE)",
+    "Levels": {
+      "B": "bilingual",
+      "M": "monolingual"
+    },
+    "Source": "Per-participant values from speech_participant_list.xlsx (sheet Sheet1, column LANGUAGE) of the public OSF release https://osf.io/54q2j (the spreadsheet is not part of this copy)."
   }
 }
