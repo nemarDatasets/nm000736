@@ -1,6 +1,6 @@
 1.0.22	2026-12-26
 	- Removed internal pipeline files (code/conversion/inputs/census_measure.json and code/paper_match/MATCH.md, code/paper_match/match.json).
-	- README: added a brief Experiment section (aim, stimulus language, block timing, infant state) and noted that sub-5765 lacks an events file in the Directory layout line.
+	- README: added a brief Experiment section (aim and forward/backward speech contrast, pointing to the paper and preprint for stimulus language, block timing, and infant state) and noted that sub-5765 lacks an events file in the Directory layout line.
 
 1.0.21	2026-12-26
 	- Rewrote all 71 SNIRF files so that no leftover date bytes remain; every stored value is unchanged.
