@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months (osf:54q2j)",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 71 four-month-old infants during a speech-processing task. The task presented forward and backward speech, and the study examined functional brain adaptations to speech in bilingual infants. Recordings were made at the Basque Center on Cognition, Brain and Language using 48 channels sampled at 15.625 Hz and stored in SNIRF format.",
-  "methods_description": "Continuous-wave fNIRS was recorded from infants with 24 source-detector pairs (48 channels, two wavelengths) at 15.625 Hz during a speech task with forward and backward speech conditions. Data were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling.",
+  "description": "A BIDS-NIRS (SNIRF) conversion of a continuous-wave fNIRS dataset recorded during speech processing in 4-month-old infants, including bilingual infants, at the Basque Center on Cognition, Brain and Language. It contains 71 infant recordings acquired with a 48-channel NIRScout system while infants listened to forward and backward speech. Participant sex and age in days, event markers and optode montage information are provided.",
+  "methods_description": "Recordings were acquired with a NIRScout system (NIRx) using 8 sources and 12 detectors at 760 and 850 nm, forming 48 channels sampled at 15.625 Hz. Infants performed a speech task with forward and backward speech conditions. The data were converted to SNIRF without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,13 +19,13 @@
       "term": "near-infrared spectroscopy"
     },
     {
-      "term": "infants"
-    },
-    {
-      "term": "speech perception"
+      "term": "infant"
     },
     {
       "term": "bilingualism"
+    },
+    {
+      "term": "speech perception"
     },
     {
       "term": "language development"
@@ -77,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "af901709ba7205cde517505f54bc45f4d5253e3969739486ee028a47ff35a91c"
+  "source_hash": "14eb60600c11351e6aa998baf55975f54cb391ebc3231799db7b5853035d5e1d"
 }
