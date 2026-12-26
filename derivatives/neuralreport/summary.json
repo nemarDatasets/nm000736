@@ -1,8 +1,8 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-11T06:14:44+00:00",
-  "dataset_id": "nm000736_nrtest",
-  "dataset_title": "speech_fNIRS_4Months: fNIRS study of speech at 4 months",
+  "dataset_id": "nm000736",
+  "dataset_title": "speech_fNIRS_4Months (osf:54q2j)",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

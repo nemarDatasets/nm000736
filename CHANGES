@@ -1,3 +1,11 @@
+1.0.20	2026-12-26
+	- README: added a Known source issues section on the signal shared by source codes 5302 and 5313 and on the recordings that the source release files under "discarded".
+	- README: the ethics quote now cites the open-access preprint in which it appears, and the preprint was added to ReferencesAndLinks.
+	- SourceDatasets URL set to https://osf.io/54q2j.
+	- participants.json: descriptions corrected for participant_id and for the source spreadsheet, which is not part of this copy.
+	- Quality-control report documents use the current dataset title; identifiers of unrelated datasets removed from code/.
+	- No recording, channel or event file changed.
+
 1.0.19	2026-12-25
 	- README no longer describes sourcedata/ files that are not in this copy.
 	- Added an Events section: marker meanings, the one recording without markers, and the value column, which is the source stimulus amplitude and not a condition code.

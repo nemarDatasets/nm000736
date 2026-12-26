@@ -1,6 +1,6 @@
-# NeuralReport Quality Control — speech_fNIRS_4Months: fNIRS study of speech at 4 months
+# NeuralReport Quality Control — speech_fNIRS_4Months (osf:54q2j)
 
-Automated signal quality and feasibility summary for `speech_fNIRS_4Months: fNIRS study of speech at 4 months`.
+Automated signal quality and feasibility summary for `speech_fNIRS_4Months (osf:54q2j)`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS
