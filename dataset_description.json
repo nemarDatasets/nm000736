@@ -31,5 +31,6 @@
   "Version": "1.0.23",
   "EthicsApprovals": [
     "This study was carried out at the Basque Center on Cognition, Brain and Language (BCBL) and received approval from its local ethical committee."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000736"
 }
