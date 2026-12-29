@@ -1,10 +1,8 @@
 # speech_fNIRS_4Months: fNIRS of 71 four-month-old infants listening to forward and backward speech
 
-The original source files are not part of this NEMAR copy (they were removed on 2026-12-25); they remain available at https://osf.io/54q2j.
-
 ## Overview and scope of this NEMAR deposit
 
-This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "speech_fNIRS_4Months" (`10.17605/osf.io/54q2j`, Version `2024-07-12`, https://osf.io/54q2j). This BIDS-NIRS conversion includes 71 infant participants and 71 unique fNIRS SNIRF recordings (`task-speech`, 48 channels: 24 source-detector pairs across two wavelengths at 15.625 Hz (15.63 Hz); `MeasurementDate` coarsened to `2024-01-01` (day and month set to 01 January)). One upstream file whose signal is identical to that of another file was omitted (see "Known source issues"). `participants.tsv` contains `participant_id`, `sex` (`M`/`F`/`n/a`), and `age_days` (age in days, `n/a` where missing from the source table), derived directly from columns `GENDER` and `DAYS` of the upstream `CC-BY-4.0` OSF spreadsheet `speech_participant_list.xlsx` while omitting all free-text `NOTES` and internal codes. The `.mat`, `.nirs` and `.rtf` files of the source release are omitted.
+This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release derived from the public dataset "speech_fNIRS_4Months" (`10.17605/osf.io/54q2j`, Version `2024-07-12`, https://osf.io/54q2j). This BIDS-NIRS conversion includes 71 infant participants and 71 unique fNIRS SNIRF recordings (`task-speech`, 48 channels: 24 source-detector pairs across two wavelengths at 15.625 Hz). One upstream file whose signal is identical to that of another file was omitted (see "Known source issues"). `participants.tsv` has four columns, described under "Dataset summary". The original source files are not part of this copy.
 
 ## Source and citation
 
@@ -19,13 +17,13 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Dataset summary (measured at HEAD)
 
 - **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
-- **Participants**: 71 (`participants.tsv` columns: `participant_id`, `age` in whole months, `sex`, `group`)
+- **Participants**: 71 infants. `participants.tsv` has four columns: `participant_id`, `sex` (41 `F`, 30 `M`), `age` in whole months (4 for every infant) and `group`, the language group (33 `B` bilingual, 38 `M` monolingual). No value is missing.
 - **Participant count reconciliation**: The upstream OSF archive contains 72 SNIRF files under 72 infant codes. Two of them (codes 5302 and 5313) hold the same signal, so one was kept, which gives 71 BIDS participants and 71 SNIRF recordings.
 - **SNIRF recordings**: 71 files (`21.52` hours total)
 - **BIDS task labels**: `speech` (`task-speech`)
-- **Channels per recording**: 48 optical channels (2 wavelengths)
+- **Channels per recording**: 48 optical channels (2 wavelengths). Each SNIRF file also has 8 auxiliary channels, aux1 to aux8, kept as in the source
 - **Device**: NIRScout (NIRx Medical Technologies), 8 sources and 12 detectors, 760 and 850 nm, as described in the preprint (https://doi.org/10.1101/2024.01.26.577342)
-- **Sampling frequency**: 15.625 Hz (15.63 Hz)
+- **Sampling frequency**: 15.625 Hz
 - **Header acquisition dates (`MeasurementDate`)**: `2024-01-01`, a placeholder in every file. The clock time (`MeasurementTime`) is kept.
 
 ## Licence and ethics
@@ -45,7 +43,7 @@ This study investigates how 4-month-old infants process natural speech compared 
 ## Events
 
 - 70 of the 71 recordings have an `*_events.tsv` file (20,180 events). The recording of `sub-5765` has no stimulus markers in the source, so it has none.
-- `trial_type` holds the marker number stored in the source file. According to the source release notes, `2` is the forward speech condition (1,667 events) and `6` the backward speech condition (1,672 events); the other numbers are described there as sentence, block and experiment boundary markers for the simultaneous EEG.
+- `trial_type` holds the marker number stored in the source file. According to the source release notes, `2` is the forward speech condition (1,667 events) and `6` the backward speech condition (1,672 events); the other numbers (1, 3, 4, 5, 7, 8, 9, 10 and 15) are described there together as sentence, block and experiment boundary markers for the simultaneous EEG, without saying which number is which.
 - `value` holds the stimulus amplitude stored in the source file. It is 1.0 for every event and is not a condition code.
 
 ## Known source issues
@@ -56,7 +54,7 @@ This study investigates how 4-month-old infants process natural speech compared 
 ## Conversion and provenance notes
 
 - Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
-- Redundant upstream archives, native non-BIDS data copies and auxiliary documents are omitted. The source release is cited above.
+- The source release is cited above; its original files are not included.
 
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-speech_events.json`, `task-speech_nirs.json`: BIDS root metadata and official CC-BY-4.0 license text.

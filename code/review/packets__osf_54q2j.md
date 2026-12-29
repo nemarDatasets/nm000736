@@ -203,7 +203,7 @@ sub-5765
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label"
   }
 }
 
@@ -212,7 +212,7 @@ sub-5765
 ```
 # speech_fNIRS_4Months
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Source
 
@@ -236,7 +236,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Participants
 
-- participants.tsv lists the 71 converted subjects. Only participant_id is given as a column; see the notes below for what the release states about the participants.
+- participants.tsv lists the 71 converted subjects. Columns: participant_id, sex, age, group.
 - Sex, age and language group are in participants.tsv.
 
 ## Conversion

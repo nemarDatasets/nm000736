@@ -1,7 +1,8 @@
 1.0.23	2026-12-26
 	- Name: source title kept, description added (2026-12-29).
-	- participants.tsv: added sex, age (whole months) and language group.
-	- participants.json: described group values (B=bilingual, M=monolingual).
+	- participants.tsv: added sex, age and language group. Age is in whole months, 4 for every infant. It was first filled in days (age_days) and was rounded on 2026-12-28; the note sent with publication request 3240 describes the earlier column.
+	- participants.json: group values described (B=bilingual, M=monolingual).
+	- README and task-speech_events.json: participant columns and event markers described the same way everywhere (2026-12-29).
 	- README: described MeasurementDate and MeasurementTime.
 
 1.0.22	2026-12-26

@@ -4,6 +4,6 @@
  "subjects_expected": 71,
  "subjects_evidence": "71 distinct numeric infant codes in the SNIRF file names (review osf_54q2j)",
  "participants_note": [
-  "A participant list (xlsx) with sex and age in days exists in the release; it is not merged into participants.tsv here (its codes use another prefix and the sheet holds free-text notes)."
+  "Sex, age in whole months and language group are in participants.tsv."
  ]
 }
