@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "speech_fNIRS_4Months (osf:54q2j)",
-  "description": "Continuous-wave fNIRS recordings from 71 four-month-old infants (including bilingual infants) during passive listening to natural forward speech and time-reversed (backward) speech. Data were acquired with a NIRScout system (48 channels, 760 and 850 nm, 15.625 Hz) at the Basque Center on Cognition, Brain and Language. This is a BIDS-NIRS (SNIRF) conversion of the public OSF release, intended to study functional brain adaptations during speech processing in early infancy.",
-  "methods_description": "fNIRS was recorded with a NIRx NIRScout using 8 sources and 12 detectors (24 source-detector pairs, 48 channels) at 760 and 850 nm and a sampling rate of 15.625 Hz. Infants passively listened to blocks of forward and backward speech. Written parental consent was obtained and the study was approved by the local ethics committee.",
+  "title": "speech_fNIRS_4Months: fNIRS of 71 four-month-old infants listening to forward and backward speech",
+  "description": "Continuous-wave fNIRS recordings from 71 four-month-old infants during passive listening to forward (natural) and backward (time-reversed) speech. Data were acquired at the Basque Center on Cognition, Brain and Language with a NIRScout system (48 channels, 760 and 850 nm) to study functional brain adaptations in speech processing, including in bilingual infants. This is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
+  "methods_description": "Recordings used a NIRx NIRScout continuous-wave system with 8 sources and 12 detectors (24 source-detector pairs, 48 channels) at 760 and 850 nm, sampled at 15.625 Hz. Infants passively listened to blocks of forward and backward speech. Event markers identify the forward and backward conditions.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,21 +16,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "infant"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "speech processing"
+      "term": "infants"
+    },
+    {
+      "term": "speech perception"
     },
     {
       "term": "bilingualism"
     },
     {
       "term": "language development"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -66,7 +66,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.31 GB (293 files)"
+    "676 MB (72 files)"
   ],
   "formats": [
     ".html",
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "58005246251c8a456dc752add579a1f4d4a2abf609a7f0b93a09625f55e36337"
+  "source_hash": "695b218509c7a21f1060ae733de3892db8e1ce97fc3877b3724f24d537cf240c"
 }
