@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months (osf:54q2j)",
-  "description": "A BIDS-NIRS conversion of continuous-wave fNIRS recordings from 71 four-month-old infants listening passively to forward (natural) and time-reversed (backward) speech. Data were acquired with a 48-channel NIRScout system at the Basque Center on Cognition, Brain and Language. The dataset supports study of functional brain adaptations during speech processing in early infancy, including bilingual infants.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout (8 sources, 12 detectors, 760 and 850 nm, 48 channels, 15.625 Hz) during a passive listening paradigm with forward and backward speech blocks. Recordings were converted to SNIRF without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings from 71 four-month-old infants (including bilingual infants) during passive listening to natural forward speech and time-reversed (backward) speech. Data were acquired with a NIRScout system (48 channels, 760 and 850 nm, 15.625 Hz) at the Basque Center on Cognition, Brain and Language. This is a BIDS-NIRS (SNIRF) conversion of the public OSF release, intended to study functional brain adaptations during speech processing in early infancy.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout using 8 sources and 12 detectors (24 source-detector pairs, 48 channels) at 760 and 850 nm and a sampling rate of 15.625 Hz. Infants passively listened to blocks of forward and backward speech. Written parental consent was obtained and the study was approved by the local ethics committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,12 +25,12 @@
       "term": "bilingualism"
     },
     {
+      "term": "language development"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "language development"
     }
   ],
   "related_identifiers": [
@@ -66,7 +66,7 @@
     "nirs"
   ],
   "sizes": [
-    "4.63 GB (435 files)"
+    "3.31 GB (293 files)"
   ],
   "formats": [
     ".html",
@@ -79,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7084420b390366dabd919dacb4e75b9b1e8c45ef5cbf92bf00d809dd886fd65b"
+  "source_hash": "58005246251c8a456dc752add579a1f4d4a2abf609a7f0b93a09625f55e36337"
 }
