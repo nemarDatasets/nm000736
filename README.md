@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000736-blue)](https://doi.org/10.82901/nemar.nm000736)
+
 # speech_fNIRS_4Months: fNIRS of 71 four-month-old infants listening to forward and backward speech
 
 ## Overview and scope of this NEMAR deposit
