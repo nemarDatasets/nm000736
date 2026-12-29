@@ -1,6 +1,6 @@
-# NeuralReport Quality Control — speech_fNIRS_4Months (osf:54q2j)
+# NeuralReport Quality Control — speech_fNIRS_4Months: fNIRS of 71 four-month-old infants listening to forward and backward speech
 
-Automated signal quality and feasibility summary for `speech_fNIRS_4Months (osf:54q2j)`.
+Automated signal quality and feasibility summary for `speech_fNIRS_4Months: fNIRS of 71 four-month-old infants listening to forward and backward speech`.
 
 - **QC Status**: PASSED
 - **Modality**: FNIRS

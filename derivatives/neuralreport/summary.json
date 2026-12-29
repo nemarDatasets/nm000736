@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T08:09:04+00:00",
   "dataset_id": "nm000736",
-  "dataset_title": "speech_fNIRS_4Months (osf:54q2j)",
+  "dataset_title": "speech_fNIRS_4Months: fNIRS of 71 four-month-old infants listening to forward and backward speech",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
   "tier": "light",

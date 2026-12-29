@@ -1,4 +1,4 @@
-# speech_fNIRS_4Months (osf:54q2j)
+# speech_fNIRS_4Months: fNIRS of 71 four-month-old infants listening to forward and backward speech
 
 The original source files are not part of this NEMAR copy (they were removed on 2026-12-25); they remain available at https://osf.io/54q2j.
 
