@@ -286,12 +286,12 @@
    "cells_in_new_columns": 122,
    "columns_added": [
     "sex",
-    "age_days"
+    "age"
    ],
    "columns_filled": [],
    "deposit_ids": 71,
    "described": [
-    "age_days",
+    "age",
     "sex"
    ],
    "description_keys_dropped_not_strict_json": [],

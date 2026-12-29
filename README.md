@@ -19,14 +19,14 @@ This repository is a curated BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF) release d
 ## Dataset summary (measured at HEAD)
 
 - **Modality**: Functional near-infrared spectroscopy (`nirs`, continuous-wave SNIRF)
-- **Participants**: 71 (`participants.tsv` columns: `participant_id`, `age_days`, `sex`, `group`)
+- **Participants**: 71 (`participants.tsv` columns: `participant_id`, `age` in whole months, `sex`, `group`)
 - **Participant count reconciliation**: The upstream OSF archive contains 72 SNIRF files under 72 infant codes. Two of them (codes 5302 and 5313) hold the same signal, so one was kept, which gives 71 BIDS participants and 71 SNIRF recordings.
 - **SNIRF recordings**: 71 files (`21.52` hours total)
 - **BIDS task labels**: `speech` (`task-speech`)
 - **Channels per recording**: 48 optical channels (2 wavelengths)
 - **Device**: NIRScout (NIRx Medical Technologies), 8 sources and 12 detectors, 760 and 850 nm, as described in the preprint (https://doi.org/10.1101/2024.01.26.577342)
 - **Sampling frequency**: 15.625 Hz (15.63 Hz)
-- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01` (coarsened; each SNIRF file was rewritten in full so that no earlier date value remains in unused file space; `MeasurementTime` clock time is retained)
+- **Header acquisition dates (`MeasurementDate`)**: `2024-01-01`, a placeholder in every file. The clock time (`MeasurementTime`) is kept.
 
 ## Licence and ethics
 
@@ -50,13 +50,13 @@ This study investigates how 4-month-old infants process natural speech compared 
 
 ## Known source issues
 
-- The source files for infant codes 5302 and 5313 contain the same signal, although the source participant list describes two different infants. Only `sub-5302` is included. The source does not say which infant the signal belongs to, so the `sex` and `age_days` values of `sub-5302` (those listed for code 5302) are uncertain.
+- The source files for infant codes 5302 and 5313 contain the same signal, although they stand for two different infants. Only `sub-5302` is included. The source does not say which infant the signal belongs to, so the values of `sub-5302` in `participants.tsv` are uncertain.
 - The source release files the processed data of 14 recordings in a folder named `discarded`. Thirteen of them are included here because their SNIRF files are part of the release: `sub-5179`, `sub-5191`, `sub-5195`, `sub-5215`, `sub-5232`, `sub-5302`, `sub-5310`, `sub-5341`, `sub-5351`, `sub-5553`, `sub-5620`, `sub-5721` and `sub-5765`. The fourteenth is the omitted code 5313. The preprint reports that fourteen infants were excluded for insufficient data quality. Consider excluding these recordings when reproducing the published analysis.
 
 ## Conversion and provenance notes
 
 - Continuous-wave optical time-series samples, time vectors, optode/probe coordinates, and event onsets/durations were converted to BIDS-NIRS SNIRF without filtering, resampling, or rescaling (`code/` documents the conversion scripts).
-- All unscreened or redundant upstream archives, native non-BIDS data copies, auxiliary documents, and the participant spreadsheet are omitted; the source release remains available at the cited upstream DOI.
+- Redundant upstream archives, native non-BIDS data copies and auxiliary documents are omitted. The source release is cited above.
 
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-speech_events.json`, `task-speech_nirs.json`: BIDS root metadata and official CC-BY-4.0 license text.

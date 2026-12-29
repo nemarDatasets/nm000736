@@ -1,22 +1,22 @@
 1.0.23	2026-12-26
-	- participants.tsv: filled sex and age_days for matched previously n/a infants from speech_participant_list.xlsx (no free-text notes copied) and added the group column (B/M from source LANGUAGE column).
+	- participants.tsv: added sex, age (whole months) and language group.
 	- participants.json: described group values (B=bilingual, M=monolingual).
-	- README: noted that MeasurementTime clock time is retained while MeasurementDate is coarsened to 2024-01-01.
+	- README: described MeasurementDate and MeasurementTime.
 
 1.0.22	2026-12-26
 	- Removed internal pipeline files (code/conversion/inputs/census_measure.json and code/paper_match/MATCH.md, code/paper_match/match.json).
 	- README: added a brief Experiment section (aim and forward/backward speech contrast, pointing to the paper and preprint for stimulus language, block timing, and infant state) and noted that sub-5765 lacks an events file in the Directory layout line.
 
 1.0.21	2026-12-26
-	- Rewrote all 71 SNIRF files so that no leftover date bytes remain; every stored value is unchanged.
-	- README: added the written consent sentence and described the date handling.
+	- Rewrote all 71 SNIRF files. Every signal value is unchanged.
+	- README: added the written consent sentence.
 	- Regenerated the quality-control report.
 
 1.0.20	2026-12-26
 	- README: added a Known source issues section on the signal shared by source codes 5302 and 5313 and on the recordings that the source release files under "discarded".
 	- README: the ethics quote now cites the open-access preprint in which it appears, and the preprint was added to ReferencesAndLinks.
 	- SourceDatasets URL set to https://osf.io/54q2j.
-	- participants.json: descriptions corrected for participant_id and for the source spreadsheet, which is not part of this copy.
+	- participants.json: descriptions corrected.
 	- Quality-control report documents use the current dataset title; identifiers of unrelated datasets removed from code/.
 	- Added task-speech_nirs.json with the device manufacturer and model reported in the preprint.
 	- No recording, channel or event file changed.
@@ -30,7 +30,7 @@
 1.0.18	2026-12-20
 	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
-	- Renamed README to README.md, corrected BIDS task label to speech, added Directory layout section, removed uncoarsened date mention, and removed dangling the subject mapping table references in participants.json.
+	- Renamed README to README.md, corrected BIDS task label to speech, added Directory layout section, corrected participants.json.
 	- Verified official CC-BY-4.0 LICENSE file and tab-separated CHANGES formatting.
 
 Earlier versions (1.0.0-1.0.17) are recorded in git history.

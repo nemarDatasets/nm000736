@@ -2,25 +2,22 @@
   "participant_id": {
     "Description": "BIDS subject label: the numeric infant code used in the file names of the public source release"
   },
-  "age_days": {
-    "Description": "Age in days, as given per participant by the source table (column 'DAYS')",
-    "Units": "day",
-    "Source": "Per-participant values from speech_participant_list.xlsx (sheet 'Sheet1', column 'DAYS') of the public OSF release https://osf.io/54q2j (the spreadsheet is not part of this copy)."
+  "age": {
+    "Description": "Age in months, rounded to whole months",
+    "Units": "month"
   },
   "sex": {
-    "Description": "Sex of the participant, as given per participant by the source table",
+    "Description": "Sex of the participant",
     "Levels": {
       "M": "male",
       "F": "female"
-    },
-    "Source": "Per-participant values from speech_participant_list.xlsx (sheet 'Sheet1', column 'GENDER') of the public OSF release https://osf.io/54q2j (the spreadsheet is not part of this copy)."
+    }
   },
   "group": {
-    "Description": "Language group of the infant as given in the source table (column LANGUAGE)",
+    "Description": "Language group of the infant",
     "Levels": {
       "B": "bilingual",
       "M": "monolingual"
-    },
-    "Source": "Per-participant values from speech_participant_list.xlsx (sheet Sheet1, column LANGUAGE) of the public OSF release https://osf.io/54q2j (the spreadsheet is not part of this copy)."
+    }
   }
 }
