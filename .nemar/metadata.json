@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "speech_fNIRS_4Months: fNIRS of 71 four-month-old infants listening to forward and backward speech",
-  "description": "Continuous-wave fNIRS recordings from 71 four-month-old infants during passive listening to forward (natural) and backward (time-reversed) speech. Data were acquired at the Basque Center on Cognition, Brain and Language with a NIRScout system (48 channels, 760 and 850 nm) to study functional brain adaptations in speech processing, including in bilingual infants. This is a BIDS-NIRS (SNIRF) conversion of the public OSF release.",
-  "methods_description": "Recordings used a NIRx NIRScout continuous-wave system with 8 sources and 12 detectors (24 source-detector pairs, 48 channels) at 760 and 850 nm, sampled at 15.625 Hz. Infants passively listened to blocks of forward and backward speech. Event markers identify the forward and backward conditions.",
+  "description": "Continuous-wave fNIRS recordings from 71 four-month-old infants (33 bilingual, 38 monolingual) during passive listening to forward and time-reversed (backward) natural speech. Data were acquired with a 48-channel NIRScout system at 15.625 Hz and converted to BIDS-NIRS (SNIRF) from the public OSF release. The dataset supports investigation of early functional brain adaptations to speech processing in infancy.",
+  "methods_description": "Recordings used a NIRx NIRScout continuous-wave system with 8 sources and 12 detectors (24 source-detector pairs, 760 and 850 nm), sampled at 15.625 Hz. Infants passively listened to blocks of forward and backward speech, with stimulus markers stored as events. Data were collected at the Basque Center on Cognition, Brain and Language with parental written informed consent.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,18 +16,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "infant"
     },
     {
-      "term": "infants"
-    },
-    {
-      "term": "speech perception"
+      "term": "speech processing"
     },
     {
       "term": "bilingualism"
+    },
+    {
+      "term": "backward speech"
     },
     {
       "term": "language development"
@@ -57,7 +55,7 @@
     {
       "identifier": "10.1101/2024.01.26.577342",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -79,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "695b218509c7a21f1060ae733de3892db8e1ce97fc3877b3724f24d537cf240c"
+  "source_hash": "61ace7374dcccc11811842bd4dfd3fe3898fcf93ac9c6be2d78318e6dd9a6c77"
 }
